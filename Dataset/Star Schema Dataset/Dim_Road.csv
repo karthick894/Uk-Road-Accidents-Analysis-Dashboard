@@ -1,0 +1,1577 @@
+Road_Key,Road_Type,Road_Surface_Conditions,Speed_Limit,Junction_Detail,Junction_Control
+1,Dual carriageway,Dry,20,Crossroads,Auto traffic signal
+2,Dual carriageway,Wet or damp,20,Crossroads,Auto traffic signal
+3,Dual carriageway,Dry,20,Crossroads,Give way or uncontrolled
+4,Dual carriageway,Dry,20,Mini-roundabout,Auto traffic signal
+5,Dual carriageway,Wet or damp,20,More than 4 arms (not roundabout),Auto traffic signal
+6,Dual carriageway,Dry,20,Not at junction or within 20 metres,Data missing or out of range
+7,Dual carriageway,Snow,20,Not at junction or within 20 metres,Data missing or out of range
+8,Dual carriageway,Wet or damp,20,Not at junction or within 20 metres,Data missing or out of range
+9,Dual carriageway,Dry,20,Not at junction or within 20 metres,Not at junction or within 20 metres
+10,Dual carriageway,Wet or damp,20,Other junction,Give way or uncontrolled
+11,Dual carriageway,Dry,20,Private drive or entrance,Give way or uncontrolled
+12,Dual carriageway,Dry,20,Roundabout,Auto traffic signal
+13,Dual carriageway,Dry,20,Roundabout,Give way or uncontrolled
+14,Dual carriageway,Dry,20,T or staggered junction,Give way or uncontrolled
+15,Dual carriageway,Wet or damp,20,T or staggered junction,Give way or uncontrolled
+16,Dual carriageway,Dry,30,Crossroads,Authorised person
+17,Dual carriageway,Wet or damp,30,Crossroads,Authorised person
+18,Dual carriageway,Dry,30,Crossroads,Auto traffic signal
+19,Dual carriageway,Frost or ice,30,Crossroads,Auto traffic signal
+20,Dual carriageway,Others,30,Crossroads,Auto traffic signal
+21,Dual carriageway,Snow,30,Crossroads,Auto traffic signal
+22,Dual carriageway,Wet or damp,30,Crossroads,Auto traffic signal
+23,Dual carriageway,Dry,30,Crossroads,Give way or uncontrolled
+24,Dual carriageway,Frost or ice,30,Crossroads,Give way or uncontrolled
+25,Dual carriageway,Snow,30,Crossroads,Give way or uncontrolled
+26,Dual carriageway,Wet or damp,30,Crossroads,Give way or uncontrolled
+27,Dual carriageway,Dry,30,Crossroads,Stop sign
+28,Dual carriageway,Wet or damp,30,Crossroads,Stop sign
+29,Dual carriageway,Dry,30,Mini-roundabout,Auto traffic signal
+30,Dual carriageway,Wet or damp,30,Mini-roundabout,Auto traffic signal
+31,Dual carriageway,Dry,30,Mini-roundabout,Give way or uncontrolled
+32,Dual carriageway,Snow,30,Mini-roundabout,Give way or uncontrolled
+33,Dual carriageway,Wet or damp,30,Mini-roundabout,Give way or uncontrolled
+34,Dual carriageway,Dry,30,Mini-roundabout,Stop sign
+35,Dual carriageway,Dry,30,More than 4 arms (not roundabout),Authorised person
+36,Dual carriageway,Dry,30,More than 4 arms (not roundabout),Auto traffic signal
+37,Dual carriageway,Frost or ice,30,More than 4 arms (not roundabout),Auto traffic signal
+38,Dual carriageway,Others,30,More than 4 arms (not roundabout),Auto traffic signal
+39,Dual carriageway,Snow,30,More than 4 arms (not roundabout),Auto traffic signal
+40,Dual carriageway,Wet or damp,30,More than 4 arms (not roundabout),Auto traffic signal
+41,Dual carriageway,Dry,30,More than 4 arms (not roundabout),Give way or uncontrolled
+42,Dual carriageway,Frost or ice,30,More than 4 arms (not roundabout),Give way or uncontrolled
+43,Dual carriageway,Snow,30,More than 4 arms (not roundabout),Give way or uncontrolled
+44,Dual carriageway,Wet or damp,30,More than 4 arms (not roundabout),Give way or uncontrolled
+45,Dual carriageway,Wet or damp,30,More than 4 arms (not roundabout),Stop sign
+46,Dual carriageway,Dry,30,Not at junction or within 20 metres,Data missing or out of range
+47,Dual carriageway,Flood over 3cm. deep,30,Not at junction or within 20 metres,Data missing or out of range
+48,Dual carriageway,Frost or ice,30,Not at junction or within 20 metres,Data missing or out of range
+49,Dual carriageway,Snow,30,Not at junction or within 20 metres,Data missing or out of range
+50,Dual carriageway,Wet or damp,30,Not at junction or within 20 metres,Data missing or out of range
+51,Dual carriageway,Dry,30,Not at junction or within 20 metres,Give way or uncontrolled
+52,Dual carriageway,Dry,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+53,Dual carriageway,Frost or ice,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+54,Dual carriageway,Snow,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+55,Dual carriageway,Wet or damp,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+56,Dual carriageway,Dry,30,Other junction,Authorised person
+57,Dual carriageway,Wet or damp,30,Other junction,Authorised person
+58,Dual carriageway,Dry,30,Other junction,Auto traffic signal
+59,Dual carriageway,Frost or ice,30,Other junction,Auto traffic signal
+60,Dual carriageway,Wet or damp,30,Other junction,Auto traffic signal
+61,Dual carriageway,Dry,30,Other junction,Data missing or out of range
+62,Dual carriageway,Wet or damp,30,Other junction,Data missing or out of range
+63,Dual carriageway,Dry,30,Other junction,Give way or uncontrolled
+64,Dual carriageway,Frost or ice,30,Other junction,Give way or uncontrolled
+65,Dual carriageway,Snow,30,Other junction,Give way or uncontrolled
+66,Dual carriageway,Wet or damp,30,Other junction,Give way or uncontrolled
+67,Dual carriageway,Dry,30,Other junction,Stop sign
+68,Dual carriageway,Dry,30,Private drive or entrance,Auto traffic signal
+69,Dual carriageway,Wet or damp,30,Private drive or entrance,Auto traffic signal
+70,Dual carriageway,Dry,30,Private drive or entrance,Data missing or out of range
+71,Dual carriageway,Dry,30,Private drive or entrance,Give way or uncontrolled
+72,Dual carriageway,Frost or ice,30,Private drive or entrance,Give way or uncontrolled
+73,Dual carriageway,Snow,30,Private drive or entrance,Give way or uncontrolled
+74,Dual carriageway,Wet or damp,30,Private drive or entrance,Give way or uncontrolled
+75,Dual carriageway,Dry,30,Roundabout,Authorised person
+76,Dual carriageway,Frost or ice,30,Roundabout,Authorised person
+77,Dual carriageway,Dry,30,Roundabout,Auto traffic signal
+78,Dual carriageway,Frost or ice,30,Roundabout,Auto traffic signal
+79,Dual carriageway,Snow,30,Roundabout,Auto traffic signal
+80,Dual carriageway,Wet or damp,30,Roundabout,Auto traffic signal
+81,Dual carriageway,Dry,30,Roundabout,Give way or uncontrolled
+82,Dual carriageway,Flood over 3cm. deep,30,Roundabout,Give way or uncontrolled
+83,Dual carriageway,Frost or ice,30,Roundabout,Give way or uncontrolled
+84,Dual carriageway,Snow,30,Roundabout,Give way or uncontrolled
+85,Dual carriageway,Wet or damp,30,Roundabout,Give way or uncontrolled
+86,Dual carriageway,Dry,30,Roundabout,Stop sign
+87,Dual carriageway,Wet or damp,30,Roundabout,Stop sign
+88,Dual carriageway,Wet or damp,30,Slip road,Authorised person
+89,Dual carriageway,Dry,30,Slip road,Auto traffic signal
+90,Dual carriageway,Frost or ice,30,Slip road,Auto traffic signal
+91,Dual carriageway,Wet or damp,30,Slip road,Auto traffic signal
+92,Dual carriageway,Dry,30,Slip road,Give way or uncontrolled
+93,Dual carriageway,Frost or ice,30,Slip road,Give way or uncontrolled
+94,Dual carriageway,Wet or damp,30,Slip road,Give way or uncontrolled
+95,Dual carriageway,Dry,30,T or staggered junction,Authorised person
+96,Dual carriageway,Wet or damp,30,T or staggered junction,Authorised person
+97,Dual carriageway,Dry,30,T or staggered junction,Auto traffic signal
+98,Dual carriageway,Flood over 3cm. deep,30,T or staggered junction,Auto traffic signal
+99,Dual carriageway,Frost or ice,30,T or staggered junction,Auto traffic signal
+100,Dual carriageway,Others,30,T or staggered junction,Auto traffic signal
+101,Dual carriageway,Snow,30,T or staggered junction,Auto traffic signal
+102,Dual carriageway,Wet or damp,30,T or staggered junction,Auto traffic signal
+103,Dual carriageway,Dry,30,T or staggered junction,Give way or uncontrolled
+104,Dual carriageway,Flood over 3cm. deep,30,T or staggered junction,Give way or uncontrolled
+105,Dual carriageway,Frost or ice,30,T or staggered junction,Give way or uncontrolled
+106,Dual carriageway,Others,30,T or staggered junction,Give way or uncontrolled
+107,Dual carriageway,Snow,30,T or staggered junction,Give way or uncontrolled
+108,Dual carriageway,Wet or damp,30,T or staggered junction,Give way or uncontrolled
+109,Dual carriageway,Dry,30,T or staggered junction,Stop sign
+110,Dual carriageway,Snow,30,T or staggered junction,Stop sign
+111,Dual carriageway,Wet or damp,30,T or staggered junction,Stop sign
+112,Dual carriageway,Dry,40,Crossroads,Auto traffic signal
+113,Dual carriageway,Flood over 3cm. deep,40,Crossroads,Auto traffic signal
+114,Dual carriageway,Frost or ice,40,Crossroads,Auto traffic signal
+115,Dual carriageway,Others,40,Crossroads,Auto traffic signal
+116,Dual carriageway,Snow,40,Crossroads,Auto traffic signal
+117,Dual carriageway,Wet or damp,40,Crossroads,Auto traffic signal
+118,Dual carriageway,Dry,40,Crossroads,Give way or uncontrolled
+119,Dual carriageway,Frost or ice,40,Crossroads,Give way or uncontrolled
+120,Dual carriageway,Snow,40,Crossroads,Give way or uncontrolled
+121,Dual carriageway,Wet or damp,40,Crossroads,Give way or uncontrolled
+122,Dual carriageway,Dry,40,Mini-roundabout,Auto traffic signal
+123,Dual carriageway,Dry,40,Mini-roundabout,Give way or uncontrolled
+124,Dual carriageway,Wet or damp,40,Mini-roundabout,Give way or uncontrolled
+125,Dual carriageway,Wet or damp,40,More than 4 arms (not roundabout),Authorised person
+126,Dual carriageway,Dry,40,More than 4 arms (not roundabout),Auto traffic signal
+127,Dual carriageway,Frost or ice,40,More than 4 arms (not roundabout),Auto traffic signal
+128,Dual carriageway,Wet or damp,40,More than 4 arms (not roundabout),Auto traffic signal
+129,Dual carriageway,Dry,40,More than 4 arms (not roundabout),Give way or uncontrolled
+130,Dual carriageway,Snow,40,More than 4 arms (not roundabout),Give way or uncontrolled
+131,Dual carriageway,Wet or damp,40,More than 4 arms (not roundabout),Give way or uncontrolled
+132,Dual carriageway,Dry,40,More than 4 arms (not roundabout),Stop sign
+133,Dual carriageway,Frost or ice,40,More than 4 arms (not roundabout),Stop sign
+134,Dual carriageway,Dry,40,Not at junction or within 20 metres,Data missing or out of range
+135,Dual carriageway,Flood over 3cm. deep,40,Not at junction or within 20 metres,Data missing or out of range
+136,Dual carriageway,Frost or ice,40,Not at junction or within 20 metres,Data missing or out of range
+137,Dual carriageway,Others,40,Not at junction or within 20 metres,Data missing or out of range
+138,Dual carriageway,Snow,40,Not at junction or within 20 metres,Data missing or out of range
+139,Dual carriageway,Wet or damp,40,Not at junction or within 20 metres,Data missing or out of range
+140,Dual carriageway,Dry,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+141,Dual carriageway,Flood over 3cm. deep,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+142,Dual carriageway,Frost or ice,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+143,Dual carriageway,Snow,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+144,Dual carriageway,Wet or damp,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+145,Dual carriageway,Dry,40,Other junction,Authorised person
+146,Dual carriageway,Dry,40,Other junction,Auto traffic signal
+147,Dual carriageway,Frost or ice,40,Other junction,Auto traffic signal
+148,Dual carriageway,Wet or damp,40,Other junction,Auto traffic signal
+149,Dual carriageway,Dry,40,Other junction,Give way or uncontrolled
+150,Dual carriageway,Frost or ice,40,Other junction,Give way or uncontrolled
+151,Dual carriageway,Snow,40,Other junction,Give way or uncontrolled
+152,Dual carriageway,Wet or damp,40,Other junction,Give way or uncontrolled
+153,Dual carriageway,Dry,40,Other junction,Stop sign
+154,Dual carriageway,Frost or ice,40,Other junction,Stop sign
+155,Dual carriageway,Snow,40,Other junction,Stop sign
+156,Dual carriageway,Wet or damp,40,Other junction,Stop sign
+157,Dual carriageway,Dry,40,Private drive or entrance,Auto traffic signal
+158,Dual carriageway,Frost or ice,40,Private drive or entrance,Auto traffic signal
+159,Dual carriageway,Wet or damp,40,Private drive or entrance,Auto traffic signal
+160,Dual carriageway,Dry,40,Private drive or entrance,Data missing or out of range
+161,Dual carriageway,Dry,40,Private drive or entrance,Give way or uncontrolled
+162,Dual carriageway,Frost or ice,40,Private drive or entrance,Give way or uncontrolled
+163,Dual carriageway,Snow,40,Private drive or entrance,Give way or uncontrolled
+164,Dual carriageway,Wet or damp,40,Private drive or entrance,Give way or uncontrolled
+165,Dual carriageway,Dry,40,Roundabout,Authorised person
+166,Dual carriageway,Dry,40,Roundabout,Auto traffic signal
+167,Dual carriageway,Frost or ice,40,Roundabout,Auto traffic signal
+168,Dual carriageway,Snow,40,Roundabout,Auto traffic signal
+169,Dual carriageway,Wet or damp,40,Roundabout,Auto traffic signal
+170,Dual carriageway,Dry,40,Roundabout,Give way or uncontrolled
+171,Dual carriageway,Frost or ice,40,Roundabout,Give way or uncontrolled
+172,Dual carriageway,Snow,40,Roundabout,Give way or uncontrolled
+173,Dual carriageway,Wet or damp,40,Roundabout,Give way or uncontrolled
+174,Dual carriageway,Dry,40,Roundabout,Stop sign
+175,Dual carriageway,Dry,40,Slip road,Authorised person
+176,Dual carriageway,Wet or damp,40,Slip road,Authorised person
+177,Dual carriageway,Dry,40,Slip road,Auto traffic signal
+178,Dual carriageway,Frost or ice,40,Slip road,Auto traffic signal
+179,Dual carriageway,Wet or damp,40,Slip road,Auto traffic signal
+180,Dual carriageway,Dry,40,Slip road,Give way or uncontrolled
+181,Dual carriageway,Frost or ice,40,Slip road,Give way or uncontrolled
+182,Dual carriageway,Wet or damp,40,Slip road,Give way or uncontrolled
+183,Dual carriageway,Dry,40,T or staggered junction,Authorised person
+184,Dual carriageway,Wet or damp,40,T or staggered junction,Authorised person
+185,Dual carriageway,Dry,40,T or staggered junction,Auto traffic signal
+186,Dual carriageway,Flood over 3cm. deep,40,T or staggered junction,Auto traffic signal
+187,Dual carriageway,Frost or ice,40,T or staggered junction,Auto traffic signal
+188,Dual carriageway,Others,40,T or staggered junction,Auto traffic signal
+189,Dual carriageway,Snow,40,T or staggered junction,Auto traffic signal
+190,Dual carriageway,Wet or damp,40,T or staggered junction,Auto traffic signal
+191,Dual carriageway,Dry,40,T or staggered junction,Give way or uncontrolled
+192,Dual carriageway,Flood over 3cm. deep,40,T or staggered junction,Give way or uncontrolled
+193,Dual carriageway,Frost or ice,40,T or staggered junction,Give way or uncontrolled
+194,Dual carriageway,Snow,40,T or staggered junction,Give way or uncontrolled
+195,Dual carriageway,Wet or damp,40,T or staggered junction,Give way or uncontrolled
+196,Dual carriageway,Dry,40,T or staggered junction,Stop sign
+197,Dual carriageway,Wet or damp,40,T or staggered junction,Stop sign
+198,Dual carriageway,Dry,50,Crossroads,Auto traffic signal
+199,Dual carriageway,Flood over 3cm. deep,50,Crossroads,Auto traffic signal
+200,Dual carriageway,Frost or ice,50,Crossroads,Auto traffic signal
+201,Dual carriageway,Snow,50,Crossroads,Auto traffic signal
+202,Dual carriageway,Wet or damp,50,Crossroads,Auto traffic signal
+203,Dual carriageway,Dry,50,Crossroads,Give way or uncontrolled
+204,Dual carriageway,Frost or ice,50,Crossroads,Give way or uncontrolled
+205,Dual carriageway,Wet or damp,50,Crossroads,Give way or uncontrolled
+206,Dual carriageway,Dry,50,Mini-roundabout,Auto traffic signal
+207,Dual carriageway,Dry,50,Mini-roundabout,Give way or uncontrolled
+208,Dual carriageway,Dry,50,More than 4 arms (not roundabout),Auto traffic signal
+209,Dual carriageway,Frost or ice,50,More than 4 arms (not roundabout),Auto traffic signal
+210,Dual carriageway,Snow,50,More than 4 arms (not roundabout),Auto traffic signal
+211,Dual carriageway,Wet or damp,50,More than 4 arms (not roundabout),Auto traffic signal
+212,Dual carriageway,Dry,50,More than 4 arms (not roundabout),Give way or uncontrolled
+213,Dual carriageway,Frost or ice,50,More than 4 arms (not roundabout),Give way or uncontrolled
+214,Dual carriageway,Snow,50,More than 4 arms (not roundabout),Give way or uncontrolled
+215,Dual carriageway,Wet or damp,50,More than 4 arms (not roundabout),Give way or uncontrolled
+216,Dual carriageway,Dry,50,Not at junction or within 20 metres,Data missing or out of range
+217,Dual carriageway,Flood over 3cm. deep,50,Not at junction or within 20 metres,Data missing or out of range
+218,Dual carriageway,Frost or ice,50,Not at junction or within 20 metres,Data missing or out of range
+219,Dual carriageway,Snow,50,Not at junction or within 20 metres,Data missing or out of range
+220,Dual carriageway,Wet or damp,50,Not at junction or within 20 metres,Data missing or out of range
+221,Dual carriageway,Dry,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+222,Dual carriageway,Frost or ice,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+223,Dual carriageway,Snow,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+224,Dual carriageway,Wet or damp,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+225,Dual carriageway,Dry,50,Other junction,Authorised person
+226,Dual carriageway,Dry,50,Other junction,Auto traffic signal
+227,Dual carriageway,Wet or damp,50,Other junction,Auto traffic signal
+228,Dual carriageway,Dry,50,Other junction,Data missing or out of range
+229,Dual carriageway,Wet or damp,50,Other junction,Data missing or out of range
+230,Dual carriageway,Dry,50,Other junction,Give way or uncontrolled
+231,Dual carriageway,Frost or ice,50,Other junction,Give way or uncontrolled
+232,Dual carriageway,Snow,50,Other junction,Give way or uncontrolled
+233,Dual carriageway,Wet or damp,50,Other junction,Give way or uncontrolled
+234,Dual carriageway,Dry,50,Other junction,Stop sign
+235,Dual carriageway,Dry,50,Private drive or entrance,Give way or uncontrolled
+236,Dual carriageway,Frost or ice,50,Private drive or entrance,Give way or uncontrolled
+237,Dual carriageway,Wet or damp,50,Private drive or entrance,Give way or uncontrolled
+238,Dual carriageway,Dry,50,Roundabout,Auto traffic signal
+239,Dual carriageway,Frost or ice,50,Roundabout,Auto traffic signal
+240,Dual carriageway,Wet or damp,50,Roundabout,Auto traffic signal
+241,Dual carriageway,Dry,50,Roundabout,Give way or uncontrolled
+242,Dual carriageway,Frost or ice,50,Roundabout,Give way or uncontrolled
+243,Dual carriageway,Snow,50,Roundabout,Give way or uncontrolled
+244,Dual carriageway,Wet or damp,50,Roundabout,Give way or uncontrolled
+245,Dual carriageway,Dry,50,Roundabout,Stop sign
+246,Dual carriageway,Wet or damp,50,Roundabout,Stop sign
+247,Dual carriageway,Dry,50,Slip road,Authorised person
+248,Dual carriageway,Dry,50,Slip road,Auto traffic signal
+249,Dual carriageway,Wet or damp,50,Slip road,Auto traffic signal
+250,Dual carriageway,Dry,50,Slip road,Give way or uncontrolled
+251,Dual carriageway,Flood over 3cm. deep,50,Slip road,Give way or uncontrolled
+252,Dual carriageway,Frost or ice,50,Slip road,Give way or uncontrolled
+253,Dual carriageway,Snow,50,Slip road,Give way or uncontrolled
+254,Dual carriageway,Wet or damp,50,Slip road,Give way or uncontrolled
+255,Dual carriageway,Dry,50,Slip road,Stop sign
+256,Dual carriageway,Dry,50,T or staggered junction,Authorised person
+257,Dual carriageway,Dry,50,T or staggered junction,Auto traffic signal
+258,Dual carriageway,Frost or ice,50,T or staggered junction,Auto traffic signal
+259,Dual carriageway,Snow,50,T or staggered junction,Auto traffic signal
+260,Dual carriageway,Wet or damp,50,T or staggered junction,Auto traffic signal
+261,Dual carriageway,Dry,50,T or staggered junction,Give way or uncontrolled
+262,Dual carriageway,Frost or ice,50,T or staggered junction,Give way or uncontrolled
+263,Dual carriageway,Others,50,T or staggered junction,Give way or uncontrolled
+264,Dual carriageway,Snow,50,T or staggered junction,Give way or uncontrolled
+265,Dual carriageway,Wet or damp,50,T or staggered junction,Give way or uncontrolled
+266,Dual carriageway,Dry,50,T or staggered junction,Stop sign
+267,Dual carriageway,Dry,60,Crossroads,Auto traffic signal
+268,Dual carriageway,Frost or ice,60,Crossroads,Auto traffic signal
+269,Dual carriageway,Wet or damp,60,Crossroads,Auto traffic signal
+270,Dual carriageway,Dry,60,Crossroads,Give way or uncontrolled
+271,Dual carriageway,Snow,60,Crossroads,Give way or uncontrolled
+272,Dual carriageway,Wet or damp,60,Crossroads,Give way or uncontrolled
+273,Dual carriageway,Dry,60,Crossroads,Stop sign
+274,Dual carriageway,Wet or damp,60,Crossroads,Stop sign
+275,Dual carriageway,Wet or damp,60,Mini-roundabout,Give way or uncontrolled
+276,Dual carriageway,Dry,60,More than 4 arms (not roundabout),Auto traffic signal
+277,Dual carriageway,Wet or damp,60,More than 4 arms (not roundabout),Auto traffic signal
+278,Dual carriageway,Dry,60,More than 4 arms (not roundabout),Give way or uncontrolled
+279,Dual carriageway,Wet or damp,60,More than 4 arms (not roundabout),Give way or uncontrolled
+280,Dual carriageway,Dry,60,Not at junction or within 20 metres,Data missing or out of range
+281,Dual carriageway,Flood over 3cm. deep,60,Not at junction or within 20 metres,Data missing or out of range
+282,Dual carriageway,Frost or ice,60,Not at junction or within 20 metres,Data missing or out of range
+283,Dual carriageway,Others,60,Not at junction or within 20 metres,Data missing or out of range
+284,Dual carriageway,Snow,60,Not at junction or within 20 metres,Data missing or out of range
+285,Dual carriageway,Wet or damp,60,Not at junction or within 20 metres,Data missing or out of range
+286,Dual carriageway,Dry,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+287,Dual carriageway,Flood over 3cm. deep,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+288,Dual carriageway,Frost or ice,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+289,Dual carriageway,Snow,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+290,Dual carriageway,Wet or damp,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+291,Dual carriageway,Wet or damp,60,Other junction,Authorised person
+292,Dual carriageway,Dry,60,Other junction,Auto traffic signal
+293,Dual carriageway,Wet or damp,60,Other junction,Auto traffic signal
+294,Dual carriageway,Dry,60,Other junction,Give way or uncontrolled
+295,Dual carriageway,Frost or ice,60,Other junction,Give way or uncontrolled
+296,Dual carriageway,Wet or damp,60,Other junction,Give way or uncontrolled
+297,Dual carriageway,Dry,60,Other junction,Stop sign
+298,Dual carriageway,Wet or damp,60,Other junction,Stop sign
+299,Dual carriageway,Wet or damp,60,Private drive or entrance,Auto traffic signal
+300,Dual carriageway,Dry,60,Private drive or entrance,Give way or uncontrolled
+301,Dual carriageway,Frost or ice,60,Private drive or entrance,Give way or uncontrolled
+302,Dual carriageway,Wet or damp,60,Private drive or entrance,Give way or uncontrolled
+303,Dual carriageway,Dry,60,Roundabout,Auto traffic signal
+304,Dual carriageway,Snow,60,Roundabout,Auto traffic signal
+305,Dual carriageway,Wet or damp,60,Roundabout,Auto traffic signal
+306,Dual carriageway,Dry,60,Roundabout,Give way or uncontrolled
+307,Dual carriageway,Frost or ice,60,Roundabout,Give way or uncontrolled
+308,Dual carriageway,Snow,60,Roundabout,Give way or uncontrolled
+309,Dual carriageway,Wet or damp,60,Roundabout,Give way or uncontrolled
+310,Dual carriageway,Dry,60,Roundabout,Stop sign
+311,Dual carriageway,Wet or damp,60,Slip road,Authorised person
+312,Dual carriageway,Dry,60,Slip road,Auto traffic signal
+313,Dual carriageway,Dry,60,Slip road,Give way or uncontrolled
+314,Dual carriageway,Frost or ice,60,Slip road,Give way or uncontrolled
+315,Dual carriageway,Snow,60,Slip road,Give way or uncontrolled
+316,Dual carriageway,Wet or damp,60,Slip road,Give way or uncontrolled
+317,Dual carriageway,Dry,60,Slip road,Stop sign
+318,Dual carriageway,Dry,60,T or staggered junction,Auto traffic signal
+319,Dual carriageway,Frost or ice,60,T or staggered junction,Auto traffic signal
+320,Dual carriageway,Wet or damp,60,T or staggered junction,Auto traffic signal
+321,Dual carriageway,Dry,60,T or staggered junction,Give way or uncontrolled
+322,Dual carriageway,Frost or ice,60,T or staggered junction,Give way or uncontrolled
+323,Dual carriageway,Snow,60,T or staggered junction,Give way or uncontrolled
+324,Dual carriageway,Wet or damp,60,T or staggered junction,Give way or uncontrolled
+325,Dual carriageway,Dry,60,T or staggered junction,Stop sign
+326,Dual carriageway,Wet or damp,60,T or staggered junction,Stop sign
+327,Dual carriageway,Dry,70,Crossroads,Auto traffic signal
+328,Dual carriageway,Frost or ice,70,Crossroads,Auto traffic signal
+329,Dual carriageway,Wet or damp,70,Crossroads,Auto traffic signal
+330,Dual carriageway,Dry,70,Crossroads,Give way or uncontrolled
+331,Dual carriageway,Frost or ice,70,Crossroads,Give way or uncontrolled
+332,Dual carriageway,Snow,70,Crossroads,Give way or uncontrolled
+333,Dual carriageway,Wet or damp,70,Crossroads,Give way or uncontrolled
+334,Dual carriageway,Dry,70,Crossroads,Stop sign
+335,Dual carriageway,Dry,70,Mini-roundabout,Give way or uncontrolled
+336,Dual carriageway,Wet or damp,70,Mini-roundabout,Give way or uncontrolled
+337,Dual carriageway,Dry,70,More than 4 arms (not roundabout),Auto traffic signal
+338,Dual carriageway,Frost or ice,70,More than 4 arms (not roundabout),Auto traffic signal
+339,Dual carriageway,Wet or damp,70,More than 4 arms (not roundabout),Auto traffic signal
+340,Dual carriageway,Dry,70,More than 4 arms (not roundabout),Give way or uncontrolled
+341,Dual carriageway,Frost or ice,70,More than 4 arms (not roundabout),Give way or uncontrolled
+342,Dual carriageway,Wet or damp,70,More than 4 arms (not roundabout),Give way or uncontrolled
+343,Dual carriageway,Dry,70,Not at junction or within 20 metres,Data missing or out of range
+344,Dual carriageway,Flood over 3cm. deep,70,Not at junction or within 20 metres,Data missing or out of range
+345,Dual carriageway,Frost or ice,70,Not at junction or within 20 metres,Data missing or out of range
+346,Dual carriageway,Others,70,Not at junction or within 20 metres,Data missing or out of range
+347,Dual carriageway,Snow,70,Not at junction or within 20 metres,Data missing or out of range
+348,Dual carriageway,Wet or damp,70,Not at junction or within 20 metres,Data missing or out of range
+349,Dual carriageway,Dry,70,Not at junction or within 20 metres,Not at junction or within 20 metres
+350,Dual carriageway,Flood over 3cm. deep,70,Not at junction or within 20 metres,Not at junction or within 20 metres
+351,Dual carriageway,Frost or ice,70,Not at junction or within 20 metres,Not at junction or within 20 metres
+352,Dual carriageway,Snow,70,Not at junction or within 20 metres,Not at junction or within 20 metres
+353,Dual carriageway,Wet or damp,70,Not at junction or within 20 metres,Not at junction or within 20 metres
+354,Dual carriageway,Dry,70,Other junction,Authorised person
+355,Dual carriageway,Dry,70,Other junction,Auto traffic signal
+356,Dual carriageway,Wet or damp,70,Other junction,Auto traffic signal
+357,Dual carriageway,Dry,70,Other junction,Give way or uncontrolled
+358,Dual carriageway,Flood over 3cm. deep,70,Other junction,Give way or uncontrolled
+359,Dual carriageway,Frost or ice,70,Other junction,Give way or uncontrolled
+360,Dual carriageway,Snow,70,Other junction,Give way or uncontrolled
+361,Dual carriageway,Wet or damp,70,Other junction,Give way or uncontrolled
+362,Dual carriageway,Dry,70,Private drive or entrance,Give way or uncontrolled
+363,Dual carriageway,Flood over 3cm. deep,70,Private drive or entrance,Give way or uncontrolled
+364,Dual carriageway,Snow,70,Private drive or entrance,Give way or uncontrolled
+365,Dual carriageway,Wet or damp,70,Private drive or entrance,Give way or uncontrolled
+366,Dual carriageway,Dry,70,Roundabout,Authorised person
+367,Dual carriageway,Wet or damp,70,Roundabout,Authorised person
+368,Dual carriageway,Dry,70,Roundabout,Auto traffic signal
+369,Dual carriageway,Frost or ice,70,Roundabout,Auto traffic signal
+370,Dual carriageway,Snow,70,Roundabout,Auto traffic signal
+371,Dual carriageway,Wet or damp,70,Roundabout,Auto traffic signal
+372,Dual carriageway,Dry,70,Roundabout,Give way or uncontrolled
+373,Dual carriageway,Frost or ice,70,Roundabout,Give way or uncontrolled
+374,Dual carriageway,Snow,70,Roundabout,Give way or uncontrolled
+375,Dual carriageway,Wet or damp,70,Roundabout,Give way or uncontrolled
+376,Dual carriageway,Wet or damp,70,Roundabout,Stop sign
+377,Dual carriageway,Dry,70,Slip road,Authorised person
+378,Dual carriageway,Frost or ice,70,Slip road,Authorised person
+379,Dual carriageway,Wet or damp,70,Slip road,Authorised person
+380,Dual carriageway,Dry,70,Slip road,Auto traffic signal
+381,Dual carriageway,Frost or ice,70,Slip road,Auto traffic signal
+382,Dual carriageway,Wet or damp,70,Slip road,Auto traffic signal
+383,Dual carriageway,Dry,70,Slip road,Give way or uncontrolled
+384,Dual carriageway,Flood over 3cm. deep,70,Slip road,Give way or uncontrolled
+385,Dual carriageway,Frost or ice,70,Slip road,Give way or uncontrolled
+386,Dual carriageway,Snow,70,Slip road,Give way or uncontrolled
+387,Dual carriageway,Wet or damp,70,Slip road,Give way or uncontrolled
+388,Dual carriageway,Dry,70,Slip road,Stop sign
+389,Dual carriageway,Dry,70,T or staggered junction,Auto traffic signal
+390,Dual carriageway,Frost or ice,70,T or staggered junction,Auto traffic signal
+391,Dual carriageway,Others,70,T or staggered junction,Auto traffic signal
+392,Dual carriageway,Wet or damp,70,T or staggered junction,Auto traffic signal
+393,Dual carriageway,Dry,70,T or staggered junction,Give way or uncontrolled
+394,Dual carriageway,Flood over 3cm. deep,70,T or staggered junction,Give way or uncontrolled
+395,Dual carriageway,Frost or ice,70,T or staggered junction,Give way or uncontrolled
+396,Dual carriageway,Snow,70,T or staggered junction,Give way or uncontrolled
+397,Dual carriageway,Wet or damp,70,T or staggered junction,Give way or uncontrolled
+398,Dual carriageway,Dry,70,T or staggered junction,Stop sign
+399,One way street,Wet or damp,10,Not at junction or within 20 metres,Data missing or out of range
+400,One way street,Dry,20,Crossroads,Auto traffic signal
+401,One way street,Snow,20,Crossroads,Auto traffic signal
+402,One way street,Wet or damp,20,Crossroads,Auto traffic signal
+403,One way street,Dry,20,Crossroads,Give way or uncontrolled
+404,One way street,Wet or damp,20,Crossroads,Give way or uncontrolled
+405,One way street,Dry,20,Crossroads,Stop sign
+406,One way street,Dry,20,More than 4 arms (not roundabout),Auto traffic signal
+407,One way street,Dry,20,More than 4 arms (not roundabout),Give way or uncontrolled
+408,One way street,Frost or ice,20,More than 4 arms (not roundabout),Give way or uncontrolled
+409,One way street,Dry,20,Not at junction or within 20 metres,Data missing or out of range
+410,One way street,Frost or ice,20,Not at junction or within 20 metres,Data missing or out of range
+411,One way street,Snow,20,Not at junction or within 20 metres,Data missing or out of range
+412,One way street,Wet or damp,20,Not at junction or within 20 metres,Data missing or out of range
+413,One way street,Dry,20,Not at junction or within 20 metres,Not at junction or within 20 metres
+414,One way street,Wet or damp,20,Not at junction or within 20 metres,Not at junction or within 20 metres
+415,One way street,Dry,20,Other junction,Authorised person
+416,One way street,Dry,20,Other junction,Auto traffic signal
+417,One way street,Wet or damp,20,Other junction,Auto traffic signal
+418,One way street,Dry,20,Other junction,Give way or uncontrolled
+419,One way street,Wet or damp,20,Other junction,Give way or uncontrolled
+420,One way street,Dry,20,Private drive or entrance,Give way or uncontrolled
+421,One way street,Wet or damp,20,Private drive or entrance,Give way or uncontrolled
+422,One way street,Dry,20,Roundabout,Give way or uncontrolled
+423,One way street,Dry,20,Slip road,Give way or uncontrolled
+424,One way street,Dry,20,T or staggered junction,Auto traffic signal
+425,One way street,Frost or ice,20,T or staggered junction,Auto traffic signal
+426,One way street,Wet or damp,20,T or staggered junction,Auto traffic signal
+427,One way street,Dry,20,T or staggered junction,Give way or uncontrolled
+428,One way street,Frost or ice,20,T or staggered junction,Give way or uncontrolled
+429,One way street,Wet or damp,20,T or staggered junction,Give way or uncontrolled
+430,One way street,Dry,20,T or staggered junction,Stop sign
+431,One way street,Dry,30,Crossroads,Auto traffic signal
+432,One way street,Frost or ice,30,Crossroads,Auto traffic signal
+433,One way street,Snow,30,Crossroads,Auto traffic signal
+434,One way street,Wet or damp,30,Crossroads,Auto traffic signal
+435,One way street,Dry,30,Crossroads,Give way or uncontrolled
+436,One way street,Frost or ice,30,Crossroads,Give way or uncontrolled
+437,One way street,Others,30,Crossroads,Give way or uncontrolled
+438,One way street,Snow,30,Crossroads,Give way or uncontrolled
+439,One way street,Wet or damp,30,Crossroads,Give way or uncontrolled
+440,One way street,Dry,30,Crossroads,Stop sign
+441,One way street,Snow,30,Crossroads,Stop sign
+442,One way street,Wet or damp,30,Crossroads,Stop sign
+443,One way street,Frost or ice,30,Mini-roundabout,Auto traffic signal
+444,One way street,Dry,30,Mini-roundabout,Give way or uncontrolled
+445,One way street,Frost or ice,30,Mini-roundabout,Give way or uncontrolled
+446,One way street,Wet or damp,30,Mini-roundabout,Give way or uncontrolled
+447,One way street,Dry,30,More than 4 arms (not roundabout),Auto traffic signal
+448,One way street,Snow,30,More than 4 arms (not roundabout),Auto traffic signal
+449,One way street,Wet or damp,30,More than 4 arms (not roundabout),Auto traffic signal
+450,One way street,Dry,30,More than 4 arms (not roundabout),Give way or uncontrolled
+451,One way street,Frost or ice,30,More than 4 arms (not roundabout),Give way or uncontrolled
+452,One way street,Wet or damp,30,More than 4 arms (not roundabout),Give way or uncontrolled
+453,One way street,Dry,30,More than 4 arms (not roundabout),Stop sign
+454,One way street,Dry,30,Not at junction or within 20 metres,Data missing or out of range
+455,One way street,Frost or ice,30,Not at junction or within 20 metres,Data missing or out of range
+456,One way street,Others,30,Not at junction or within 20 metres,Data missing or out of range
+457,One way street,Snow,30,Not at junction or within 20 metres,Data missing or out of range
+458,One way street,Wet or damp,30,Not at junction or within 20 metres,Data missing or out of range
+459,One way street,Dry,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+460,One way street,Frost or ice,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+461,One way street,Snow,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+462,One way street,Wet or damp,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+463,One way street,Dry,30,Other junction,Authorised person
+464,One way street,Dry,30,Other junction,Auto traffic signal
+465,One way street,Wet or damp,30,Other junction,Auto traffic signal
+466,One way street,Dry,30,Other junction,Data missing or out of range
+467,One way street,Wet or damp,30,Other junction,Data missing or out of range
+468,One way street,Dry,30,Other junction,Give way or uncontrolled
+469,One way street,Frost or ice,30,Other junction,Give way or uncontrolled
+470,One way street,Snow,30,Other junction,Give way or uncontrolled
+471,One way street,Wet or damp,30,Other junction,Give way or uncontrolled
+472,One way street,Dry,30,Other junction,Stop sign
+473,One way street,Dry,30,Private drive or entrance,Auto traffic signal
+474,One way street,Wet or damp,30,Private drive or entrance,Auto traffic signal
+475,One way street,Dry,30,Private drive or entrance,Data missing or out of range
+476,One way street,Dry,30,Private drive or entrance,Give way or uncontrolled
+477,One way street,Flood over 3cm. deep,30,Private drive or entrance,Give way or uncontrolled
+478,One way street,Frost or ice,30,Private drive or entrance,Give way or uncontrolled
+479,One way street,Snow,30,Private drive or entrance,Give way or uncontrolled
+480,One way street,Wet or damp,30,Private drive or entrance,Give way or uncontrolled
+481,One way street,Dry,30,Private drive or entrance,Stop sign
+482,One way street,Dry,30,Roundabout,Auto traffic signal
+483,One way street,Wet or damp,30,Roundabout,Auto traffic signal
+484,One way street,Dry,30,Roundabout,Give way or uncontrolled
+485,One way street,Frost or ice,30,Roundabout,Give way or uncontrolled
+486,One way street,Wet or damp,30,Roundabout,Give way or uncontrolled
+487,One way street,Dry,30,Roundabout,Stop sign
+488,One way street,Wet or damp,30,Roundabout,Stop sign
+489,One way street,Dry,30,Slip road,Authorised person
+490,One way street,Dry,30,Slip road,Auto traffic signal
+491,One way street,Dry,30,Slip road,Give way or uncontrolled
+492,One way street,Frost or ice,30,Slip road,Give way or uncontrolled
+493,One way street,Snow,30,Slip road,Give way or uncontrolled
+494,One way street,Wet or damp,30,Slip road,Give way or uncontrolled
+495,One way street,Dry,30,Slip road,Stop sign
+496,One way street,Dry,30,T or staggered junction,Authorised person
+497,One way street,Dry,30,T or staggered junction,Auto traffic signal
+498,One way street,Frost or ice,30,T or staggered junction,Auto traffic signal
+499,One way street,Others,30,T or staggered junction,Auto traffic signal
+500,One way street,Snow,30,T or staggered junction,Auto traffic signal
+501,One way street,Wet or damp,30,T or staggered junction,Auto traffic signal
+502,One way street,Dry,30,T or staggered junction,Give way or uncontrolled
+503,One way street,Flood over 3cm. deep,30,T or staggered junction,Give way or uncontrolled
+504,One way street,Frost or ice,30,T or staggered junction,Give way or uncontrolled
+505,One way street,Others,30,T or staggered junction,Give way or uncontrolled
+506,One way street,Snow,30,T or staggered junction,Give way or uncontrolled
+507,One way street,Wet or damp,30,T or staggered junction,Give way or uncontrolled
+508,One way street,Dry,30,T or staggered junction,Stop sign
+509,One way street,Frost or ice,30,T or staggered junction,Stop sign
+510,One way street,Snow,30,T or staggered junction,Stop sign
+511,One way street,Wet or damp,30,T or staggered junction,Stop sign
+512,One way street,Dry,40,Crossroads,Auto traffic signal
+513,One way street,Wet or damp,40,Crossroads,Auto traffic signal
+514,One way street,Dry,40,Crossroads,Give way or uncontrolled
+515,One way street,Dry,40,More than 4 arms (not roundabout),Auto traffic signal
+516,One way street,Dry,40,More than 4 arms (not roundabout),Give way or uncontrolled
+517,One way street,Dry,40,Not at junction or within 20 metres,Data missing or out of range
+518,One way street,Frost or ice,40,Not at junction or within 20 metres,Data missing or out of range
+519,One way street,Wet or damp,40,Not at junction or within 20 metres,Data missing or out of range
+520,One way street,Dry,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+521,One way street,Wet or damp,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+522,One way street,Dry,40,Other junction,Auto traffic signal
+523,One way street,Dry,40,Other junction,Give way or uncontrolled
+524,One way street,Wet or damp,40,Other junction,Give way or uncontrolled
+525,One way street,Dry,40,Private drive or entrance,Data missing or out of range
+526,One way street,Dry,40,Private drive or entrance,Give way or uncontrolled
+527,One way street,Dry,40,Roundabout,Auto traffic signal
+528,One way street,Dry,40,Roundabout,Give way or uncontrolled
+529,One way street,Wet or damp,40,Roundabout,Give way or uncontrolled
+530,One way street,Dry,40,Roundabout,Stop sign
+531,One way street,Frost or ice,40,Slip road,Auto traffic signal
+532,One way street,Dry,40,Slip road,Give way or uncontrolled
+533,One way street,Dry,40,T or staggered junction,Auto traffic signal
+534,One way street,Wet or damp,40,T or staggered junction,Auto traffic signal
+535,One way street,Dry,40,T or staggered junction,Give way or uncontrolled
+536,One way street,Wet or damp,40,T or staggered junction,Give way or uncontrolled
+537,One way street,Dry,50,Crossroads,Auto traffic signal
+538,One way street,Dry,50,Crossroads,Give way or uncontrolled
+539,One way street,Dry,50,Not at junction or within 20 metres,Data missing or out of range
+540,One way street,Snow,50,Not at junction or within 20 metres,Data missing or out of range
+541,One way street,Wet or damp,50,Not at junction or within 20 metres,Data missing or out of range
+542,One way street,Dry,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+543,One way street,Wet or damp,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+544,One way street,Dry,50,Other junction,Give way or uncontrolled
+545,One way street,Wet or damp,50,Other junction,Give way or uncontrolled
+546,One way street,Dry,50,Slip road,Auto traffic signal
+547,One way street,Dry,50,Slip road,Give way or uncontrolled
+548,One way street,Dry,50,T or staggered junction,Give way or uncontrolled
+549,One way street,Wet or damp,50,T or staggered junction,Give way or uncontrolled
+550,One way street,Dry,60,Crossroads,Auto traffic signal
+551,One way street,Dry,60,Crossroads,Give way or uncontrolled
+552,One way street,Wet or damp,60,Crossroads,Give way or uncontrolled
+553,One way street,Dry,60,More than 4 arms (not roundabout),Give way or uncontrolled
+554,One way street,Dry,60,Not at junction or within 20 metres,Data missing or out of range
+555,One way street,Frost or ice,60,Not at junction or within 20 metres,Data missing or out of range
+556,One way street,Others,60,Not at junction or within 20 metres,Data missing or out of range
+557,One way street,Wet or damp,60,Not at junction or within 20 metres,Data missing or out of range
+558,One way street,Dry,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+559,One way street,Frost or ice,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+560,One way street,Wet or damp,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+561,One way street,Dry,60,Other junction,Auto traffic signal
+562,One way street,Dry,60,Other junction,Give way or uncontrolled
+563,One way street,Dry,60,Other junction,Stop sign
+564,One way street,Dry,60,Private drive or entrance,Give way or uncontrolled
+565,One way street,Dry,60,Roundabout,Give way or uncontrolled
+566,One way street,Dry,60,Slip road,Give way or uncontrolled
+567,One way street,Wet or damp,60,Slip road,Give way or uncontrolled
+568,One way street,Dry,60,T or staggered junction,Auto traffic signal
+569,One way street,Dry,60,T or staggered junction,Give way or uncontrolled
+570,One way street,Wet or damp,60,T or staggered junction,Give way or uncontrolled
+571,Others,Wet or damp,10,Private drive or entrance,Give way or uncontrolled
+572,Others,Wet or damp,20,Crossroads,Give way or uncontrolled
+573,Others,Wet or damp,20,More than 4 arms (not roundabout),Give way or uncontrolled
+574,Others,Dry,20,Not at junction or within 20 metres,Data missing or out of range
+575,Others,Snow,20,Not at junction or within 20 metres,Data missing or out of range
+576,Others,Wet or damp,20,Not at junction or within 20 metres,Data missing or out of range
+577,Others,Dry,20,Not at junction or within 20 metres,Not at junction or within 20 metres
+578,Others,Frost or ice,20,Not at junction or within 20 metres,Not at junction or within 20 metres
+579,Others,Wet or damp,20,Not at junction or within 20 metres,Not at junction or within 20 metres
+580,Others,Dry,20,Other junction,Give way or uncontrolled
+581,Others,Dry,20,Private drive or entrance,Give way or uncontrolled
+582,Others,Dry,20,T or staggered junction,Give way or uncontrolled
+583,Others,Wet or damp,20,T or staggered junction,Give way or uncontrolled
+584,Others,Dry,30,Crossroads,Auto traffic signal
+585,Others,Snow,30,Crossroads,Auto traffic signal
+586,Others,Wet or damp,30,Crossroads,Auto traffic signal
+587,Others,Dry,30,Crossroads,Give way or uncontrolled
+588,Others,Frost or ice,30,Crossroads,Give way or uncontrolled
+589,Others,Wet or damp,30,Crossroads,Give way or uncontrolled
+590,Others,Dry,30,Crossroads,Stop sign
+591,Others,Dry,30,Mini-roundabout,Give way or uncontrolled
+592,Others,Wet or damp,30,Mini-roundabout,Give way or uncontrolled
+593,Others,Dry,30,More than 4 arms (not roundabout),Authorised person
+594,Others,Dry,30,More than 4 arms (not roundabout),Auto traffic signal
+595,Others,Wet or damp,30,More than 4 arms (not roundabout),Auto traffic signal
+596,Others,Dry,30,More than 4 arms (not roundabout),Give way or uncontrolled
+597,Others,Wet or damp,30,More than 4 arms (not roundabout),Give way or uncontrolled
+598,Others,Dry,30,Not at junction or within 20 metres,Auto traffic signal
+599,Others,Dry,30,Not at junction or within 20 metres,Data missing or out of range
+600,Others,Frost or ice,30,Not at junction or within 20 metres,Data missing or out of range
+601,Others,Others,30,Not at junction or within 20 metres,Data missing or out of range
+602,Others,Snow,30,Not at junction or within 20 metres,Data missing or out of range
+603,Others,Wet or damp,30,Not at junction or within 20 metres,Data missing or out of range
+604,Others,Dry,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+605,Others,Frost or ice,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+606,Others,Wet or damp,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+607,Others,Wet or damp,30,Other junction,Authorised person
+608,Others,Dry,30,Other junction,Auto traffic signal
+609,Others,Wet or damp,30,Other junction,Auto traffic signal
+610,Others,Dry,30,Other junction,Data missing or out of range
+611,Others,Dry,30,Other junction,Give way or uncontrolled
+612,Others,Frost or ice,30,Other junction,Give way or uncontrolled
+613,Others,Snow,30,Other junction,Give way or uncontrolled
+614,Others,Wet or damp,30,Other junction,Give way or uncontrolled
+615,Others,Dry,30,Other junction,Stop sign
+616,Others,Wet or damp,30,Private drive or entrance,Auto traffic signal
+617,Others,Dry,30,Private drive or entrance,Data missing or out of range
+618,Others,Dry,30,Private drive or entrance,Give way or uncontrolled
+619,Others,Frost or ice,30,Private drive or entrance,Give way or uncontrolled
+620,Others,Snow,30,Private drive or entrance,Give way or uncontrolled
+621,Others,Wet or damp,30,Private drive or entrance,Give way or uncontrolled
+622,Others,Wet or damp,30,Private drive or entrance,Stop sign
+623,Others,Dry,30,Roundabout,Auto traffic signal
+624,Others,Dry,30,Roundabout,Give way or uncontrolled
+625,Others,Frost or ice,30,Roundabout,Give way or uncontrolled
+626,Others,Snow,30,Roundabout,Give way or uncontrolled
+627,Others,Wet or damp,30,Roundabout,Give way or uncontrolled
+628,Others,Dry,30,Slip road,Give way or uncontrolled
+629,Others,Frost or ice,30,Slip road,Give way or uncontrolled
+630,Others,Dry,30,T or staggered junction,Auto traffic signal
+631,Others,Wet or damp,30,T or staggered junction,Auto traffic signal
+632,Others,Dry,30,T or staggered junction,Give way or uncontrolled
+633,Others,Frost or ice,30,T or staggered junction,Give way or uncontrolled
+634,Others,Snow,30,T or staggered junction,Give way or uncontrolled
+635,Others,Wet or damp,30,T or staggered junction,Give way or uncontrolled
+636,Others,Wet or damp,30,T or staggered junction,Stop sign
+637,Others,Wet or damp,40,Crossroads,Give way or uncontrolled
+638,Others,Dry,40,More than 4 arms (not roundabout),Auto traffic signal
+639,Others,Dry,40,Not at junction or within 20 metres,Data missing or out of range
+640,Others,Frost or ice,40,Not at junction or within 20 metres,Data missing or out of range
+641,Others,Snow,40,Not at junction or within 20 metres,Data missing or out of range
+642,Others,Wet or damp,40,Not at junction or within 20 metres,Data missing or out of range
+643,Others,Dry,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+644,Others,Dry,40,Other junction,Auto traffic signal
+645,Others,Wet or damp,40,Other junction,Auto traffic signal
+646,Others,Dry,40,Other junction,Give way or uncontrolled
+647,Others,Wet or damp,40,Other junction,Give way or uncontrolled
+648,Others,Dry,40,Private drive or entrance,Give way or uncontrolled
+649,Others,Dry,40,Roundabout,Give way or uncontrolled
+650,Others,Wet or damp,40,Roundabout,Give way or uncontrolled
+651,Others,Dry,40,Slip road,Give way or uncontrolled
+652,Others,Dry,40,T or staggered junction,Give way or uncontrolled
+653,Others,Frost or ice,40,T or staggered junction,Give way or uncontrolled
+654,Others,Wet or damp,40,T or staggered junction,Give way or uncontrolled
+655,Others,Dry,50,Crossroads,Auto traffic signal
+656,Others,Dry,50,Crossroads,Give way or uncontrolled
+657,Others,Dry,50,More than 4 arms (not roundabout),Auto traffic signal
+658,Others,Wet or damp,50,More than 4 arms (not roundabout),Give way or uncontrolled
+659,Others,Dry,50,Not at junction or within 20 metres,Data missing or out of range
+660,Others,Wet or damp,50,Not at junction or within 20 metres,Data missing or out of range
+661,Others,Dry,50,Not at junction or within 20 metres,Give way or uncontrolled
+662,Others,Dry,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+663,Others,Wet or damp,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+664,Others,Dry,50,Other junction,Give way or uncontrolled
+665,Others,Dry,50,Private drive or entrance,Give way or uncontrolled
+666,Others,Wet or damp,50,Private drive or entrance,Give way or uncontrolled
+667,Others,Dry,50,Roundabout,Give way or uncontrolled
+668,Others,Wet or damp,50,Roundabout,Give way or uncontrolled
+669,Others,Wet or damp,50,Slip road,Give way or uncontrolled
+670,Others,Dry,50,T or staggered junction,Give way or uncontrolled
+671,Others,Dry,60,Crossroads,Give way or uncontrolled
+672,Others,Wet or damp,60,Crossroads,Give way or uncontrolled
+673,Others,Dry,60,Not at junction or within 20 metres,Data missing or out of range
+674,Others,Flood over 3cm. deep,60,Not at junction or within 20 metres,Data missing or out of range
+675,Others,Frost or ice,60,Not at junction or within 20 metres,Data missing or out of range
+676,Others,Others,60,Not at junction or within 20 metres,Data missing or out of range
+677,Others,Snow,60,Not at junction or within 20 metres,Data missing or out of range
+678,Others,Wet or damp,60,Not at junction or within 20 metres,Data missing or out of range
+679,Others,Dry,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+680,Others,Frost or ice,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+681,Others,Wet or damp,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+682,Others,Dry,60,Other junction,Authorised person
+683,Others,Dry,60,Other junction,Give way or uncontrolled
+684,Others,Snow,60,Other junction,Give way or uncontrolled
+685,Others,Wet or damp,60,Other junction,Give way or uncontrolled
+686,Others,Dry,60,Private drive or entrance,Give way or uncontrolled
+687,Others,Others,60,Private drive or entrance,Give way or uncontrolled
+688,Others,Dry,60,Roundabout,Authorised person
+689,Others,Dry,60,Roundabout,Give way or uncontrolled
+690,Others,Wet or damp,60,Roundabout,Give way or uncontrolled
+691,Others,Dry,60,Slip road,Give way or uncontrolled
+692,Others,Dry,60,T or staggered junction,Give way or uncontrolled
+693,Others,Snow,60,T or staggered junction,Give way or uncontrolled
+694,Others,Wet or damp,60,T or staggered junction,Give way or uncontrolled
+695,Others,Dry,70,Not at junction or within 20 metres,Data missing or out of range
+696,Others,Frost or ice,70,Not at junction or within 20 metres,Data missing or out of range
+697,Others,Wet or damp,70,Not at junction or within 20 metres,Data missing or out of range
+698,Others,Dry,70,Not at junction or within 20 metres,Not at junction or within 20 metres
+699,Others,Wet or damp,70,Not at junction or within 20 metres,Not at junction or within 20 metres
+700,Others,Dry,70,Other junction,Give way or uncontrolled
+701,Others,Dry,70,Roundabout,Auto traffic signal
+702,Others,Dry,70,Roundabout,Give way or uncontrolled
+703,Others,Wet or damp,70,Roundabout,Give way or uncontrolled
+704,Others,Dry,70,Slip road,Give way or uncontrolled
+705,Others,Frost or ice,70,Slip road,Give way or uncontrolled
+706,Others,Wet or damp,70,Slip road,Give way or uncontrolled
+707,Others,Dry,70,T or staggered junction,Give way or uncontrolled
+708,Others,Wet or damp,70,T or staggered junction,Give way or uncontrolled
+709,Roundabout,Wet or damp,20,Crossroads,Give way or uncontrolled
+710,Roundabout,Dry,20,Mini-roundabout,Give way or uncontrolled
+711,Roundabout,Frost or ice,20,Mini-roundabout,Give way or uncontrolled
+712,Roundabout,Wet or damp,20,Mini-roundabout,Give way or uncontrolled
+713,Roundabout,Dry,20,Mini-roundabout,Stop sign
+714,Roundabout,Dry,20,Not at junction or within 20 metres,Data missing or out of range
+715,Roundabout,Wet or damp,20,Not at junction or within 20 metres,Data missing or out of range
+716,Roundabout,Dry,20,Roundabout,Auto traffic signal
+717,Roundabout,Dry,20,Roundabout,Give way or uncontrolled
+718,Roundabout,Frost or ice,20,Roundabout,Give way or uncontrolled
+719,Roundabout,Snow,20,Roundabout,Give way or uncontrolled
+720,Roundabout,Wet or damp,20,Roundabout,Give way or uncontrolled
+721,Roundabout,Dry,20,Roundabout,Stop sign
+722,Roundabout,Dry,20,T or staggered junction,Give way or uncontrolled
+723,Roundabout,Dry,30,Crossroads,Auto traffic signal
+724,Roundabout,Frost or ice,30,Crossroads,Auto traffic signal
+725,Roundabout,Dry,30,Crossroads,Give way or uncontrolled
+726,Roundabout,Wet or damp,30,Crossroads,Give way or uncontrolled
+727,Roundabout,Dry,30,Mini-roundabout,Authorised person
+728,Roundabout,Wet or damp,30,Mini-roundabout,Authorised person
+729,Roundabout,Dry,30,Mini-roundabout,Auto traffic signal
+730,Roundabout,Wet or damp,30,Mini-roundabout,Auto traffic signal
+731,Roundabout,Dry,30,Mini-roundabout,Give way or uncontrolled
+732,Roundabout,Frost or ice,30,Mini-roundabout,Give way or uncontrolled
+733,Roundabout,Others,30,Mini-roundabout,Give way or uncontrolled
+734,Roundabout,Snow,30,Mini-roundabout,Give way or uncontrolled
+735,Roundabout,Wet or damp,30,Mini-roundabout,Give way or uncontrolled
+736,Roundabout,Dry,30,Mini-roundabout,Stop sign
+737,Roundabout,Frost or ice,30,Mini-roundabout,Stop sign
+738,Roundabout,Dry,30,More than 4 arms (not roundabout),Auto traffic signal
+739,Roundabout,Wet or damp,30,More than 4 arms (not roundabout),Auto traffic signal
+740,Roundabout,Dry,30,More than 4 arms (not roundabout),Give way or uncontrolled
+741,Roundabout,Snow,30,More than 4 arms (not roundabout),Give way or uncontrolled
+742,Roundabout,Wet or damp,30,More than 4 arms (not roundabout),Give way or uncontrolled
+743,Roundabout,Dry,30,Not at junction or within 20 metres,Data missing or out of range
+744,Roundabout,Frost or ice,30,Not at junction or within 20 metres,Data missing or out of range
+745,Roundabout,Wet or damp,30,Not at junction or within 20 metres,Data missing or out of range
+746,Roundabout,Dry,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+747,Roundabout,Wet or damp,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+748,Roundabout,Dry,30,Other junction,Auto traffic signal
+749,Roundabout,Wet or damp,30,Other junction,Auto traffic signal
+750,Roundabout,Dry,30,Other junction,Data missing or out of range
+751,Roundabout,Dry,30,Other junction,Give way or uncontrolled
+752,Roundabout,Wet or damp,30,Other junction,Give way or uncontrolled
+753,Roundabout,Dry,30,Private drive or entrance,Give way or uncontrolled
+754,Roundabout,Snow,30,Private drive or entrance,Give way or uncontrolled
+755,Roundabout,Wet or damp,30,Private drive or entrance,Give way or uncontrolled
+756,Roundabout,Dry,30,Roundabout,Authorised person
+757,Roundabout,Snow,30,Roundabout,Authorised person
+758,Roundabout,Wet or damp,30,Roundabout,Authorised person
+759,Roundabout,Dry,30,Roundabout,Auto traffic signal
+760,Roundabout,Frost or ice,30,Roundabout,Auto traffic signal
+761,Roundabout,Others,30,Roundabout,Auto traffic signal
+762,Roundabout,Snow,30,Roundabout,Auto traffic signal
+763,Roundabout,Wet or damp,30,Roundabout,Auto traffic signal
+764,Roundabout,Dry,30,Roundabout,Give way or uncontrolled
+765,Roundabout,Flood over 3cm. deep,30,Roundabout,Give way or uncontrolled
+766,Roundabout,Frost or ice,30,Roundabout,Give way or uncontrolled
+767,Roundabout,Others,30,Roundabout,Give way or uncontrolled
+768,Roundabout,Snow,30,Roundabout,Give way or uncontrolled
+769,Roundabout,Wet or damp,30,Roundabout,Give way or uncontrolled
+770,Roundabout,Dry,30,Roundabout,Stop sign
+771,Roundabout,Frost or ice,30,Roundabout,Stop sign
+772,Roundabout,Wet or damp,30,Roundabout,Stop sign
+773,Roundabout,Dry,30,Slip road,Auto traffic signal
+774,Roundabout,Wet or damp,30,Slip road,Auto traffic signal
+775,Roundabout,Dry,30,Slip road,Give way or uncontrolled
+776,Roundabout,Wet or damp,30,Slip road,Give way or uncontrolled
+777,Roundabout,Dry,30,T or staggered junction,Authorised person
+778,Roundabout,Dry,30,T or staggered junction,Auto traffic signal
+779,Roundabout,Wet or damp,30,T or staggered junction,Auto traffic signal
+780,Roundabout,Dry,30,T or staggered junction,Give way or uncontrolled
+781,Roundabout,Frost or ice,30,T or staggered junction,Give way or uncontrolled
+782,Roundabout,Snow,30,T or staggered junction,Give way or uncontrolled
+783,Roundabout,Wet or damp,30,T or staggered junction,Give way or uncontrolled
+784,Roundabout,Dry,40,Crossroads,Auto traffic signal
+785,Roundabout,Wet or damp,40,Crossroads,Auto traffic signal
+786,Roundabout,Dry,40,Crossroads,Give way or uncontrolled
+787,Roundabout,Snow,40,Crossroads,Give way or uncontrolled
+788,Roundabout,Wet or damp,40,Crossroads,Give way or uncontrolled
+789,Roundabout,Wet or damp,40,Mini-roundabout,Auto traffic signal
+790,Roundabout,Dry,40,Mini-roundabout,Give way or uncontrolled
+791,Roundabout,Frost or ice,40,Mini-roundabout,Give way or uncontrolled
+792,Roundabout,Snow,40,Mini-roundabout,Give way or uncontrolled
+793,Roundabout,Wet or damp,40,Mini-roundabout,Give way or uncontrolled
+794,Roundabout,Dry,40,More than 4 arms (not roundabout),Auto traffic signal
+795,Roundabout,Wet or damp,40,More than 4 arms (not roundabout),Auto traffic signal
+796,Roundabout,Dry,40,More than 4 arms (not roundabout),Give way or uncontrolled
+797,Roundabout,Dry,40,Not at junction or within 20 metres,Data missing or out of range
+798,Roundabout,Wet or damp,40,Not at junction or within 20 metres,Data missing or out of range
+799,Roundabout,Dry,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+800,Roundabout,Wet or damp,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+801,Roundabout,Dry,40,Other junction,Give way or uncontrolled
+802,Roundabout,Wet or damp,40,Other junction,Give way or uncontrolled
+803,Roundabout,Dry,40,Private drive or entrance,Give way or uncontrolled
+804,Roundabout,Wet or damp,40,Private drive or entrance,Give way or uncontrolled
+805,Roundabout,Dry,40,Roundabout,Authorised person
+806,Roundabout,Wet or damp,40,Roundabout,Authorised person
+807,Roundabout,Dry,40,Roundabout,Auto traffic signal
+808,Roundabout,Frost or ice,40,Roundabout,Auto traffic signal
+809,Roundabout,Snow,40,Roundabout,Auto traffic signal
+810,Roundabout,Wet or damp,40,Roundabout,Auto traffic signal
+811,Roundabout,Dry,40,Roundabout,Give way or uncontrolled
+812,Roundabout,Flood over 3cm. deep,40,Roundabout,Give way or uncontrolled
+813,Roundabout,Frost or ice,40,Roundabout,Give way or uncontrolled
+814,Roundabout,Others,40,Roundabout,Give way or uncontrolled
+815,Roundabout,Snow,40,Roundabout,Give way or uncontrolled
+816,Roundabout,Wet or damp,40,Roundabout,Give way or uncontrolled
+817,Roundabout,Dry,40,Roundabout,Stop sign
+818,Roundabout,Wet or damp,40,Roundabout,Stop sign
+819,Roundabout,Dry,40,Slip road,Auto traffic signal
+820,Roundabout,Dry,40,Slip road,Give way or uncontrolled
+821,Roundabout,Wet or damp,40,Slip road,Give way or uncontrolled
+822,Roundabout,Dry,40,T or staggered junction,Auto traffic signal
+823,Roundabout,Dry,40,T or staggered junction,Give way or uncontrolled
+824,Roundabout,Wet or damp,40,T or staggered junction,Give way or uncontrolled
+825,Roundabout,Wet or damp,50,Crossroads,Auto traffic signal
+826,Roundabout,Dry,50,Mini-roundabout,Give way or uncontrolled
+827,Roundabout,Wet or damp,50,Mini-roundabout,Give way or uncontrolled
+828,Roundabout,Dry,50,More than 4 arms (not roundabout),Auto traffic signal
+829,Roundabout,Dry,50,Not at junction or within 20 metres,Data missing or out of range
+830,Roundabout,Frost or ice,50,Not at junction or within 20 metres,Data missing or out of range
+831,Roundabout,Wet or damp,50,Not at junction or within 20 metres,Data missing or out of range
+832,Roundabout,Dry,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+833,Roundabout,Wet or damp,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+834,Roundabout,Dry,50,Roundabout,Authorised person
+835,Roundabout,Dry,50,Roundabout,Auto traffic signal
+836,Roundabout,Flood over 3cm. deep,50,Roundabout,Auto traffic signal
+837,Roundabout,Wet or damp,50,Roundabout,Auto traffic signal
+838,Roundabout,Dry,50,Roundabout,Give way or uncontrolled
+839,Roundabout,Flood over 3cm. deep,50,Roundabout,Give way or uncontrolled
+840,Roundabout,Frost or ice,50,Roundabout,Give way or uncontrolled
+841,Roundabout,Snow,50,Roundabout,Give way or uncontrolled
+842,Roundabout,Wet or damp,50,Roundabout,Give way or uncontrolled
+843,Roundabout,Dry,50,Roundabout,Stop sign
+844,Roundabout,Wet or damp,50,Roundabout,Stop sign
+845,Roundabout,Dry,50,Slip road,Auto traffic signal
+846,Roundabout,Dry,50,Slip road,Give way or uncontrolled
+847,Roundabout,Snow,50,Slip road,Give way or uncontrolled
+848,Roundabout,Dry,50,T or staggered junction,Give way or uncontrolled
+849,Roundabout,Dry,60,Crossroads,Give way or uncontrolled
+850,Roundabout,Dry,60,Mini-roundabout,Give way or uncontrolled
+851,Roundabout,Wet or damp,60,Mini-roundabout,Give way or uncontrolled
+852,Roundabout,Dry,60,More than 4 arms (not roundabout),Auto traffic signal
+853,Roundabout,Dry,60,Not at junction or within 20 metres,Data missing or out of range
+854,Roundabout,Frost or ice,60,Not at junction or within 20 metres,Data missing or out of range
+855,Roundabout,Wet or damp,60,Not at junction or within 20 metres,Data missing or out of range
+856,Roundabout,Dry,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+857,Roundabout,Frost or ice,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+858,Roundabout,Wet or damp,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+859,Roundabout,Dry,60,Other junction,Give way or uncontrolled
+860,Roundabout,Frost or ice,60,Other junction,Give way or uncontrolled
+861,Roundabout,Dry,60,Private drive or entrance,Give way or uncontrolled
+862,Roundabout,Wet or damp,60,Private drive or entrance,Give way or uncontrolled
+863,Roundabout,Dry,60,Roundabout,Authorised person
+864,Roundabout,Dry,60,Roundabout,Auto traffic signal
+865,Roundabout,Frost or ice,60,Roundabout,Auto traffic signal
+866,Roundabout,Snow,60,Roundabout,Auto traffic signal
+867,Roundabout,Wet or damp,60,Roundabout,Auto traffic signal
+868,Roundabout,Dry,60,Roundabout,Give way or uncontrolled
+869,Roundabout,Flood over 3cm. deep,60,Roundabout,Give way or uncontrolled
+870,Roundabout,Frost or ice,60,Roundabout,Give way or uncontrolled
+871,Roundabout,Others,60,Roundabout,Give way or uncontrolled
+872,Roundabout,Snow,60,Roundabout,Give way or uncontrolled
+873,Roundabout,Wet or damp,60,Roundabout,Give way or uncontrolled
+874,Roundabout,Dry,60,Roundabout,Stop sign
+875,Roundabout,Frost or ice,60,Roundabout,Stop sign
+876,Roundabout,Wet or damp,60,Roundabout,Stop sign
+877,Roundabout,Dry,60,Slip road,Give way or uncontrolled
+878,Roundabout,Wet or damp,60,Slip road,Give way or uncontrolled
+879,Roundabout,Dry,60,T or staggered junction,Give way or uncontrolled
+880,Roundabout,Wet or damp,60,T or staggered junction,Give way or uncontrolled
+881,Roundabout,Dry,70,Mini-roundabout,Give way or uncontrolled
+882,Roundabout,Dry,70,Not at junction or within 20 metres,Data missing or out of range
+883,Roundabout,Frost or ice,70,Not at junction or within 20 metres,Data missing or out of range
+884,Roundabout,Snow,70,Not at junction or within 20 metres,Data missing or out of range
+885,Roundabout,Wet or damp,70,Not at junction or within 20 metres,Data missing or out of range
+886,Roundabout,Dry,70,Not at junction or within 20 metres,Not at junction or within 20 metres
+887,Roundabout,Dry,70,Roundabout,Authorised person
+888,Roundabout,Wet or damp,70,Roundabout,Authorised person
+889,Roundabout,Dry,70,Roundabout,Auto traffic signal
+890,Roundabout,Frost or ice,70,Roundabout,Auto traffic signal
+891,Roundabout,Snow,70,Roundabout,Auto traffic signal
+892,Roundabout,Wet or damp,70,Roundabout,Auto traffic signal
+893,Roundabout,Dry,70,Roundabout,Give way or uncontrolled
+894,Roundabout,Frost or ice,70,Roundabout,Give way or uncontrolled
+895,Roundabout,Others,70,Roundabout,Give way or uncontrolled
+896,Roundabout,Snow,70,Roundabout,Give way or uncontrolled
+897,Roundabout,Wet or damp,70,Roundabout,Give way or uncontrolled
+898,Roundabout,Dry,70,Roundabout,Stop sign
+899,Roundabout,Wet or damp,70,Roundabout,Stop sign
+900,Roundabout,Dry,70,Slip road,Auto traffic signal
+901,Roundabout,Dry,70,Slip road,Give way or uncontrolled
+902,Roundabout,Wet or damp,70,Slip road,Give way or uncontrolled
+903,Roundabout,Dry,70,T or staggered junction,Give way or uncontrolled
+904,Single carriageway,Dry,10,Not at junction or within 20 metres,Data missing or out of range
+905,Single carriageway,Dry,15,Not at junction or within 20 metres,Data missing or out of range
+906,Single carriageway,Dry,20,Crossroads,Auto traffic signal
+907,Single carriageway,Frost or ice,20,Crossroads,Auto traffic signal
+908,Single carriageway,Wet or damp,20,Crossroads,Auto traffic signal
+909,Single carriageway,Dry,20,Crossroads,Give way or uncontrolled
+910,Single carriageway,Frost or ice,20,Crossroads,Give way or uncontrolled
+911,Single carriageway,Snow,20,Crossroads,Give way or uncontrolled
+912,Single carriageway,Wet or damp,20,Crossroads,Give way or uncontrolled
+913,Single carriageway,Dry,20,Crossroads,Stop sign
+914,Single carriageway,Wet or damp,20,Crossroads,Stop sign
+915,Single carriageway,Dry,20,Mini-roundabout,Auto traffic signal
+916,Single carriageway,Wet or damp,20,Mini-roundabout,Auto traffic signal
+917,Single carriageway,Dry,20,Mini-roundabout,Give way or uncontrolled
+918,Single carriageway,Wet or damp,20,Mini-roundabout,Give way or uncontrolled
+919,Single carriageway,Dry,20,More than 4 arms (not roundabout),Auto traffic signal
+920,Single carriageway,Wet or damp,20,More than 4 arms (not roundabout),Auto traffic signal
+921,Single carriageway,Dry,20,More than 4 arms (not roundabout),Give way or uncontrolled
+922,Single carriageway,Frost or ice,20,More than 4 arms (not roundabout),Give way or uncontrolled
+923,Single carriageway,Wet or damp,20,More than 4 arms (not roundabout),Give way or uncontrolled
+924,Single carriageway,Dry,20,Not at junction or within 20 metres,Data missing or out of range
+925,Single carriageway,Flood over 3cm. deep,20,Not at junction or within 20 metres,Data missing or out of range
+926,Single carriageway,Frost or ice,20,Not at junction or within 20 metres,Data missing or out of range
+927,Single carriageway,Snow,20,Not at junction or within 20 metres,Data missing or out of range
+928,Single carriageway,Wet or damp,20,Not at junction or within 20 metres,Data missing or out of range
+929,Single carriageway,Dry,20,Not at junction or within 20 metres,Not at junction or within 20 metres
+930,Single carriageway,Frost or ice,20,Not at junction or within 20 metres,Not at junction or within 20 metres
+931,Single carriageway,Snow,20,Not at junction or within 20 metres,Not at junction or within 20 metres
+932,Single carriageway,Wet or damp,20,Not at junction or within 20 metres,Not at junction or within 20 metres
+933,Single carriageway,Dry,20,Other junction,Auto traffic signal
+934,Single carriageway,Wet or damp,20,Other junction,Auto traffic signal
+935,Single carriageway,Dry,20,Other junction,Give way or uncontrolled
+936,Single carriageway,Frost or ice,20,Other junction,Give way or uncontrolled
+937,Single carriageway,Snow,20,Other junction,Give way or uncontrolled
+938,Single carriageway,Wet or damp,20,Other junction,Give way or uncontrolled
+939,Single carriageway,Dry,20,Private drive or entrance,Data missing or out of range
+940,Single carriageway,Dry,20,Private drive or entrance,Give way or uncontrolled
+941,Single carriageway,Frost or ice,20,Private drive or entrance,Give way or uncontrolled
+942,Single carriageway,Wet or damp,20,Private drive or entrance,Give way or uncontrolled
+943,Single carriageway,Dry,20,Roundabout,Auto traffic signal
+944,Single carriageway,Dry,20,Roundabout,Give way or uncontrolled
+945,Single carriageway,Wet or damp,20,Roundabout,Give way or uncontrolled
+946,Single carriageway,Dry,20,Slip road,Auto traffic signal
+947,Single carriageway,Dry,20,Slip road,Give way or uncontrolled
+948,Single carriageway,Wet or damp,20,Slip road,Give way or uncontrolled
+949,Single carriageway,Dry,20,T or staggered junction,Authorised person
+950,Single carriageway,Wet or damp,20,T or staggered junction,Authorised person
+951,Single carriageway,Dry,20,T or staggered junction,Auto traffic signal
+952,Single carriageway,Frost or ice,20,T or staggered junction,Auto traffic signal
+953,Single carriageway,Wet or damp,20,T or staggered junction,Auto traffic signal
+954,Single carriageway,Dry,20,T or staggered junction,Give way or uncontrolled
+955,Single carriageway,Frost or ice,20,T or staggered junction,Give way or uncontrolled
+956,Single carriageway,Snow,20,T or staggered junction,Give way or uncontrolled
+957,Single carriageway,Wet or damp,20,T or staggered junction,Give way or uncontrolled
+958,Single carriageway,Dry,20,T or staggered junction,Stop sign
+959,Single carriageway,Wet or damp,20,T or staggered junction,Stop sign
+960,Single carriageway,Dry,30,Crossroads,Authorised person
+961,Single carriageway,Wet or damp,30,Crossroads,Authorised person
+962,Single carriageway,Dry,30,Crossroads,Auto traffic signal
+963,Single carriageway,Flood over 3cm. deep,30,Crossroads,Auto traffic signal
+964,Single carriageway,Frost or ice,30,Crossroads,Auto traffic signal
+965,Single carriageway,Others,30,Crossroads,Auto traffic signal
+966,Single carriageway,Snow,30,Crossroads,Auto traffic signal
+967,Single carriageway,Wet or damp,30,Crossroads,Auto traffic signal
+968,Single carriageway,Dry,30,Crossroads,Give way or uncontrolled
+969,Single carriageway,Flood over 3cm. deep,30,Crossroads,Give way or uncontrolled
+970,Single carriageway,Frost or ice,30,Crossroads,Give way or uncontrolled
+971,Single carriageway,Others,30,Crossroads,Give way or uncontrolled
+972,Single carriageway,Snow,30,Crossroads,Give way or uncontrolled
+973,Single carriageway,Wet or damp,30,Crossroads,Give way or uncontrolled
+974,Single carriageway,Dry,30,Crossroads,Stop sign
+975,Single carriageway,Frost or ice,30,Crossroads,Stop sign
+976,Single carriageway,Snow,30,Crossroads,Stop sign
+977,Single carriageway,Wet or damp,30,Crossroads,Stop sign
+978,Single carriageway,Dry,30,Mini-roundabout,Auto traffic signal
+979,Single carriageway,Frost or ice,30,Mini-roundabout,Auto traffic signal
+980,Single carriageway,Wet or damp,30,Mini-roundabout,Auto traffic signal
+981,Single carriageway,Dry,30,Mini-roundabout,Give way or uncontrolled
+982,Single carriageway,Frost or ice,30,Mini-roundabout,Give way or uncontrolled
+983,Single carriageway,Snow,30,Mini-roundabout,Give way or uncontrolled
+984,Single carriageway,Wet or damp,30,Mini-roundabout,Give way or uncontrolled
+985,Single carriageway,Dry,30,Mini-roundabout,Stop sign
+986,Single carriageway,Wet or damp,30,Mini-roundabout,Stop sign
+987,Single carriageway,Dry,30,More than 4 arms (not roundabout),Authorised person
+988,Single carriageway,Wet or damp,30,More than 4 arms (not roundabout),Authorised person
+989,Single carriageway,Dry,30,More than 4 arms (not roundabout),Auto traffic signal
+990,Single carriageway,Frost or ice,30,More than 4 arms (not roundabout),Auto traffic signal
+991,Single carriageway,Others,30,More than 4 arms (not roundabout),Auto traffic signal
+992,Single carriageway,Snow,30,More than 4 arms (not roundabout),Auto traffic signal
+993,Single carriageway,Wet or damp,30,More than 4 arms (not roundabout),Auto traffic signal
+994,Single carriageway,Dry,30,More than 4 arms (not roundabout),Give way or uncontrolled
+995,Single carriageway,Frost or ice,30,More than 4 arms (not roundabout),Give way or uncontrolled
+996,Single carriageway,Others,30,More than 4 arms (not roundabout),Give way or uncontrolled
+997,Single carriageway,Snow,30,More than 4 arms (not roundabout),Give way or uncontrolled
+998,Single carriageway,Wet or damp,30,More than 4 arms (not roundabout),Give way or uncontrolled
+999,Single carriageway,Dry,30,More than 4 arms (not roundabout),Stop sign
+1000,Single carriageway,Wet or damp,30,More than 4 arms (not roundabout),Stop sign
+1001,Single carriageway,Dry,30,Not at junction or within 20 metres,Authorised person
+1002,Single carriageway,Frost or ice,30,Not at junction or within 20 metres,Auto traffic signal
+1003,Single carriageway,Wet or damp,30,Not at junction or within 20 metres,Auto traffic signal
+1004,Single carriageway,Dry,30,Not at junction or within 20 metres,Data missing or out of range
+1005,Single carriageway,Flood over 3cm. deep,30,Not at junction or within 20 metres,Data missing or out of range
+1006,Single carriageway,Frost or ice,30,Not at junction or within 20 metres,Data missing or out of range
+1007,Single carriageway,Others,30,Not at junction or within 20 metres,Data missing or out of range
+1008,Single carriageway,Snow,30,Not at junction or within 20 metres,Data missing or out of range
+1009,Single carriageway,Wet or damp,30,Not at junction or within 20 metres,Data missing or out of range
+1010,Single carriageway,Dry,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+1011,Single carriageway,Flood over 3cm. deep,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+1012,Single carriageway,Frost or ice,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+1013,Single carriageway,Snow,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+1014,Single carriageway,Wet or damp,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+1015,Single carriageway,Dry,30,Other junction,Authorised person
+1016,Single carriageway,Frost or ice,30,Other junction,Authorised person
+1017,Single carriageway,Snow,30,Other junction,Authorised person
+1018,Single carriageway,Wet or damp,30,Other junction,Authorised person
+1019,Single carriageway,Dry,30,Other junction,Auto traffic signal
+1020,Single carriageway,Flood over 3cm. deep,30,Other junction,Auto traffic signal
+1021,Single carriageway,Frost or ice,30,Other junction,Auto traffic signal
+1022,Single carriageway,Others,30,Other junction,Auto traffic signal
+1023,Single carriageway,Snow,30,Other junction,Auto traffic signal
+1024,Single carriageway,Wet or damp,30,Other junction,Auto traffic signal
+1025,Single carriageway,Dry,30,Other junction,Data missing or out of range
+1026,Single carriageway,Frost or ice,30,Other junction,Data missing or out of range
+1027,Single carriageway,Snow,30,Other junction,Data missing or out of range
+1028,Single carriageway,Wet or damp,30,Other junction,Data missing or out of range
+1029,Single carriageway,Dry,30,Other junction,Give way or uncontrolled
+1030,Single carriageway,Frost or ice,30,Other junction,Give way or uncontrolled
+1031,Single carriageway,Others,30,Other junction,Give way or uncontrolled
+1032,Single carriageway,Snow,30,Other junction,Give way or uncontrolled
+1033,Single carriageway,Wet or damp,30,Other junction,Give way or uncontrolled
+1034,Single carriageway,Dry,30,Other junction,Stop sign
+1035,Single carriageway,Frost or ice,30,Other junction,Stop sign
+1036,Single carriageway,Snow,30,Other junction,Stop sign
+1037,Single carriageway,Wet or damp,30,Other junction,Stop sign
+1038,Single carriageway,Dry,30,Private drive or entrance,Authorised person
+1039,Single carriageway,Frost or ice,30,Private drive or entrance,Authorised person
+1040,Single carriageway,Snow,30,Private drive or entrance,Authorised person
+1041,Single carriageway,Wet or damp,30,Private drive or entrance,Authorised person
+1042,Single carriageway,Dry,30,Private drive or entrance,Auto traffic signal
+1043,Single carriageway,Frost or ice,30,Private drive or entrance,Auto traffic signal
+1044,Single carriageway,Snow,30,Private drive or entrance,Auto traffic signal
+1045,Single carriageway,Wet or damp,30,Private drive or entrance,Auto traffic signal
+1046,Single carriageway,Dry,30,Private drive or entrance,Data missing or out of range
+1047,Single carriageway,Frost or ice,30,Private drive or entrance,Data missing or out of range
+1048,Single carriageway,Snow,30,Private drive or entrance,Data missing or out of range
+1049,Single carriageway,Wet or damp,30,Private drive or entrance,Data missing or out of range
+1050,Single carriageway,Dry,30,Private drive or entrance,Give way or uncontrolled
+1051,Single carriageway,Flood over 3cm. deep,30,Private drive or entrance,Give way or uncontrolled
+1052,Single carriageway,Frost or ice,30,Private drive or entrance,Give way or uncontrolled
+1053,Single carriageway,Others,30,Private drive or entrance,Give way or uncontrolled
+1054,Single carriageway,Snow,30,Private drive or entrance,Give way or uncontrolled
+1055,Single carriageway,Wet or damp,30,Private drive or entrance,Give way or uncontrolled
+1056,Single carriageway,Dry,30,Private drive or entrance,Stop sign
+1057,Single carriageway,Wet or damp,30,Private drive or entrance,Stop sign
+1058,Single carriageway,Dry,30,Roundabout,Authorised person
+1059,Single carriageway,Wet or damp,30,Roundabout,Authorised person
+1060,Single carriageway,Dry,30,Roundabout,Auto traffic signal
+1061,Single carriageway,Frost or ice,30,Roundabout,Auto traffic signal
+1062,Single carriageway,Snow,30,Roundabout,Auto traffic signal
+1063,Single carriageway,Wet or damp,30,Roundabout,Auto traffic signal
+1064,Single carriageway,Dry,30,Roundabout,Give way or uncontrolled
+1065,Single carriageway,Flood over 3cm. deep,30,Roundabout,Give way or uncontrolled
+1066,Single carriageway,Frost or ice,30,Roundabout,Give way or uncontrolled
+1067,Single carriageway,Others,30,Roundabout,Give way or uncontrolled
+1068,Single carriageway,Snow,30,Roundabout,Give way or uncontrolled
+1069,Single carriageway,Wet or damp,30,Roundabout,Give way or uncontrolled
+1070,Single carriageway,Dry,30,Roundabout,Stop sign
+1071,Single carriageway,Wet or damp,30,Roundabout,Stop sign
+1072,Single carriageway,Frost or ice,30,Slip road,Authorised person
+1073,Single carriageway,Wet or damp,30,Slip road,Authorised person
+1074,Single carriageway,Dry,30,Slip road,Auto traffic signal
+1075,Single carriageway,Frost or ice,30,Slip road,Auto traffic signal
+1076,Single carriageway,Wet or damp,30,Slip road,Auto traffic signal
+1077,Single carriageway,Dry,30,Slip road,Give way or uncontrolled
+1078,Single carriageway,Frost or ice,30,Slip road,Give way or uncontrolled
+1079,Single carriageway,Snow,30,Slip road,Give way or uncontrolled
+1080,Single carriageway,Wet or damp,30,Slip road,Give way or uncontrolled
+1081,Single carriageway,Dry,30,Slip road,Stop sign
+1082,Single carriageway,Wet or damp,30,Slip road,Stop sign
+1083,Single carriageway,Dry,30,T or staggered junction,Authorised person
+1084,Single carriageway,Frost or ice,30,T or staggered junction,Authorised person
+1085,Single carriageway,Snow,30,T or staggered junction,Authorised person
+1086,Single carriageway,Wet or damp,30,T or staggered junction,Authorised person
+1087,Single carriageway,Dry,30,T or staggered junction,Auto traffic signal
+1088,Single carriageway,Frost or ice,30,T or staggered junction,Auto traffic signal
+1089,Single carriageway,Others,30,T or staggered junction,Auto traffic signal
+1090,Single carriageway,Snow,30,T or staggered junction,Auto traffic signal
+1091,Single carriageway,Wet or damp,30,T or staggered junction,Auto traffic signal
+1092,Single carriageway,Dry,30,T or staggered junction,Give way or uncontrolled
+1093,Single carriageway,Flood over 3cm. deep,30,T or staggered junction,Give way or uncontrolled
+1094,Single carriageway,Frost or ice,30,T or staggered junction,Give way or uncontrolled
+1095,Single carriageway,Others,30,T or staggered junction,Give way or uncontrolled
+1096,Single carriageway,Snow,30,T or staggered junction,Give way or uncontrolled
+1097,Single carriageway,Wet or damp,30,T or staggered junction,Give way or uncontrolled
+1098,Single carriageway,Dry,30,T or staggered junction,Stop sign
+1099,Single carriageway,Frost or ice,30,T or staggered junction,Stop sign
+1100,Single carriageway,Others,30,T or staggered junction,Stop sign
+1101,Single carriageway,Snow,30,T or staggered junction,Stop sign
+1102,Single carriageway,Wet or damp,30,T or staggered junction,Stop sign
+1103,Single carriageway,Dry,40,Crossroads,Authorised person
+1104,Single carriageway,Dry,40,Crossroads,Auto traffic signal
+1105,Single carriageway,Frost or ice,40,Crossroads,Auto traffic signal
+1106,Single carriageway,Snow,40,Crossroads,Auto traffic signal
+1107,Single carriageway,Wet or damp,40,Crossroads,Auto traffic signal
+1108,Single carriageway,Dry,40,Crossroads,Give way or uncontrolled
+1109,Single carriageway,Frost or ice,40,Crossroads,Give way or uncontrolled
+1110,Single carriageway,Snow,40,Crossroads,Give way or uncontrolled
+1111,Single carriageway,Wet or damp,40,Crossroads,Give way or uncontrolled
+1112,Single carriageway,Dry,40,Crossroads,Stop sign
+1113,Single carriageway,Frost or ice,40,Crossroads,Stop sign
+1114,Single carriageway,Wet or damp,40,Crossroads,Stop sign
+1115,Single carriageway,Dry,40,Mini-roundabout,Authorised person
+1116,Single carriageway,Dry,40,Mini-roundabout,Auto traffic signal
+1117,Single carriageway,Dry,40,Mini-roundabout,Give way or uncontrolled
+1118,Single carriageway,Frost or ice,40,Mini-roundabout,Give way or uncontrolled
+1119,Single carriageway,Snow,40,Mini-roundabout,Give way or uncontrolled
+1120,Single carriageway,Wet or damp,40,Mini-roundabout,Give way or uncontrolled
+1121,Single carriageway,Dry,40,More than 4 arms (not roundabout),Auto traffic signal
+1122,Single carriageway,Frost or ice,40,More than 4 arms (not roundabout),Auto traffic signal
+1123,Single carriageway,Snow,40,More than 4 arms (not roundabout),Auto traffic signal
+1124,Single carriageway,Wet or damp,40,More than 4 arms (not roundabout),Auto traffic signal
+1125,Single carriageway,Dry,40,More than 4 arms (not roundabout),Give way or uncontrolled
+1126,Single carriageway,Frost or ice,40,More than 4 arms (not roundabout),Give way or uncontrolled
+1127,Single carriageway,Snow,40,More than 4 arms (not roundabout),Give way or uncontrolled
+1128,Single carriageway,Wet or damp,40,More than 4 arms (not roundabout),Give way or uncontrolled
+1129,Single carriageway,Dry,40,Not at junction or within 20 metres,Data missing or out of range
+1130,Single carriageway,Flood over 3cm. deep,40,Not at junction or within 20 metres,Data missing or out of range
+1131,Single carriageway,Frost or ice,40,Not at junction or within 20 metres,Data missing or out of range
+1132,Single carriageway,Others,40,Not at junction or within 20 metres,Data missing or out of range
+1133,Single carriageway,Snow,40,Not at junction or within 20 metres,Data missing or out of range
+1134,Single carriageway,Wet or damp,40,Not at junction or within 20 metres,Data missing or out of range
+1135,Single carriageway,Dry,40,Not at junction or within 20 metres,Give way or uncontrolled
+1136,Single carriageway,Dry,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+1137,Single carriageway,Flood over 3cm. deep,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+1138,Single carriageway,Frost or ice,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+1139,Single carriageway,Snow,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+1140,Single carriageway,Wet or damp,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+1141,Single carriageway,Dry,40,Other junction,Authorised person
+1142,Single carriageway,Wet or damp,40,Other junction,Authorised person
+1143,Single carriageway,Dry,40,Other junction,Auto traffic signal
+1144,Single carriageway,Frost or ice,40,Other junction,Auto traffic signal
+1145,Single carriageway,Snow,40,Other junction,Auto traffic signal
+1146,Single carriageway,Wet or damp,40,Other junction,Auto traffic signal
+1147,Single carriageway,Dry,40,Other junction,Data missing or out of range
+1148,Single carriageway,Wet or damp,40,Other junction,Data missing or out of range
+1149,Single carriageway,Dry,40,Other junction,Give way or uncontrolled
+1150,Single carriageway,Frost or ice,40,Other junction,Give way or uncontrolled
+1151,Single carriageway,Snow,40,Other junction,Give way or uncontrolled
+1152,Single carriageway,Wet or damp,40,Other junction,Give way or uncontrolled
+1153,Single carriageway,Dry,40,Other junction,Stop sign
+1154,Single carriageway,Wet or damp,40,Other junction,Stop sign
+1155,Single carriageway,Dry,40,Private drive or entrance,Authorised person
+1156,Single carriageway,Dry,40,Private drive or entrance,Auto traffic signal
+1157,Single carriageway,Wet or damp,40,Private drive or entrance,Auto traffic signal
+1158,Single carriageway,Dry,40,Private drive or entrance,Data missing or out of range
+1159,Single carriageway,Wet or damp,40,Private drive or entrance,Data missing or out of range
+1160,Single carriageway,Dry,40,Private drive or entrance,Give way or uncontrolled
+1161,Single carriageway,Frost or ice,40,Private drive or entrance,Give way or uncontrolled
+1162,Single carriageway,Others,40,Private drive or entrance,Give way or uncontrolled
+1163,Single carriageway,Snow,40,Private drive or entrance,Give way or uncontrolled
+1164,Single carriageway,Wet or damp,40,Private drive or entrance,Give way or uncontrolled
+1165,Single carriageway,Dry,40,Private drive or entrance,Stop sign
+1166,Single carriageway,Dry,40,Roundabout,Authorised person
+1167,Single carriageway,Dry,40,Roundabout,Auto traffic signal
+1168,Single carriageway,Frost or ice,40,Roundabout,Auto traffic signal
+1169,Single carriageway,Wet or damp,40,Roundabout,Auto traffic signal
+1170,Single carriageway,Dry,40,Roundabout,Give way or uncontrolled
+1171,Single carriageway,Frost or ice,40,Roundabout,Give way or uncontrolled
+1172,Single carriageway,Snow,40,Roundabout,Give way or uncontrolled
+1173,Single carriageway,Wet or damp,40,Roundabout,Give way or uncontrolled
+1174,Single carriageway,Dry,40,Roundabout,Stop sign
+1175,Single carriageway,Dry,40,Slip road,Auto traffic signal
+1176,Single carriageway,Wet or damp,40,Slip road,Auto traffic signal
+1177,Single carriageway,Dry,40,Slip road,Give way or uncontrolled
+1178,Single carriageway,Frost or ice,40,Slip road,Give way or uncontrolled
+1179,Single carriageway,Snow,40,Slip road,Give way or uncontrolled
+1180,Single carriageway,Wet or damp,40,Slip road,Give way or uncontrolled
+1181,Single carriageway,Dry,40,Slip road,Stop sign
+1182,Single carriageway,Dry,40,T or staggered junction,Authorised person
+1183,Single carriageway,Wet or damp,40,T or staggered junction,Authorised person
+1184,Single carriageway,Dry,40,T or staggered junction,Auto traffic signal
+1185,Single carriageway,Flood over 3cm. deep,40,T or staggered junction,Auto traffic signal
+1186,Single carriageway,Frost or ice,40,T or staggered junction,Auto traffic signal
+1187,Single carriageway,Others,40,T or staggered junction,Auto traffic signal
+1188,Single carriageway,Snow,40,T or staggered junction,Auto traffic signal
+1189,Single carriageway,Wet or damp,40,T or staggered junction,Auto traffic signal
+1190,Single carriageway,Dry,40,T or staggered junction,Give way or uncontrolled
+1191,Single carriageway,Flood over 3cm. deep,40,T or staggered junction,Give way or uncontrolled
+1192,Single carriageway,Frost or ice,40,T or staggered junction,Give way or uncontrolled
+1193,Single carriageway,Others,40,T or staggered junction,Give way or uncontrolled
+1194,Single carriageway,Snow,40,T or staggered junction,Give way or uncontrolled
+1195,Single carriageway,Wet or damp,40,T or staggered junction,Give way or uncontrolled
+1196,Single carriageway,Dry,40,T or staggered junction,Stop sign
+1197,Single carriageway,Frost or ice,40,T or staggered junction,Stop sign
+1198,Single carriageway,Wet or damp,40,T or staggered junction,Stop sign
+1199,Single carriageway,Dry,50,Crossroads,Authorised person
+1200,Single carriageway,Dry,50,Crossroads,Auto traffic signal
+1201,Single carriageway,Frost or ice,50,Crossroads,Auto traffic signal
+1202,Single carriageway,Wet or damp,50,Crossroads,Auto traffic signal
+1203,Single carriageway,Dry,50,Crossroads,Give way or uncontrolled
+1204,Single carriageway,Frost or ice,50,Crossroads,Give way or uncontrolled
+1205,Single carriageway,Others,50,Crossroads,Give way or uncontrolled
+1206,Single carriageway,Snow,50,Crossroads,Give way or uncontrolled
+1207,Single carriageway,Wet or damp,50,Crossroads,Give way or uncontrolled
+1208,Single carriageway,Dry,50,Crossroads,Stop sign
+1209,Single carriageway,Wet or damp,50,Crossroads,Stop sign
+1210,Single carriageway,Dry,50,Mini-roundabout,Give way or uncontrolled
+1211,Single carriageway,Wet or damp,50,Mini-roundabout,Give way or uncontrolled
+1212,Single carriageway,Dry,50,More than 4 arms (not roundabout),Auto traffic signal
+1213,Single carriageway,Wet or damp,50,More than 4 arms (not roundabout),Auto traffic signal
+1214,Single carriageway,Dry,50,More than 4 arms (not roundabout),Give way or uncontrolled
+1215,Single carriageway,Frost or ice,50,More than 4 arms (not roundabout),Give way or uncontrolled
+1216,Single carriageway,Wet or damp,50,More than 4 arms (not roundabout),Give way or uncontrolled
+1217,Single carriageway,Dry,50,More than 4 arms (not roundabout),Stop sign
+1218,Single carriageway,Frost or ice,50,More than 4 arms (not roundabout),Stop sign
+1219,Single carriageway,Wet or damp,50,More than 4 arms (not roundabout),Stop sign
+1220,Single carriageway,Dry,50,Not at junction or within 20 metres,Data missing or out of range
+1221,Single carriageway,Flood over 3cm. deep,50,Not at junction or within 20 metres,Data missing or out of range
+1222,Single carriageway,Frost or ice,50,Not at junction or within 20 metres,Data missing or out of range
+1223,Single carriageway,Snow,50,Not at junction or within 20 metres,Data missing or out of range
+1224,Single carriageway,Wet or damp,50,Not at junction or within 20 metres,Data missing or out of range
+1225,Single carriageway,Dry,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+1226,Single carriageway,Flood over 3cm. deep,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+1227,Single carriageway,Frost or ice,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+1228,Single carriageway,Snow,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+1229,Single carriageway,Wet or damp,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+1230,Single carriageway,Dry,50,Other junction,Auto traffic signal
+1231,Single carriageway,Wet or damp,50,Other junction,Auto traffic signal
+1232,Single carriageway,Wet or damp,50,Other junction,Data missing or out of range
+1233,Single carriageway,Dry,50,Other junction,Give way or uncontrolled
+1234,Single carriageway,Frost or ice,50,Other junction,Give way or uncontrolled
+1235,Single carriageway,Snow,50,Other junction,Give way or uncontrolled
+1236,Single carriageway,Wet or damp,50,Other junction,Give way or uncontrolled
+1237,Single carriageway,Dry,50,Other junction,Stop sign
+1238,Single carriageway,Flood over 3cm. deep,50,Other junction,Stop sign
+1239,Single carriageway,Dry,50,Private drive or entrance,Data missing or out of range
+1240,Single carriageway,Wet or damp,50,Private drive or entrance,Data missing or out of range
+1241,Single carriageway,Dry,50,Private drive or entrance,Give way or uncontrolled
+1242,Single carriageway,Frost or ice,50,Private drive or entrance,Give way or uncontrolled
+1243,Single carriageway,Snow,50,Private drive or entrance,Give way or uncontrolled
+1244,Single carriageway,Wet or damp,50,Private drive or entrance,Give way or uncontrolled
+1245,Single carriageway,Wet or damp,50,Roundabout,Authorised person
+1246,Single carriageway,Dry,50,Roundabout,Auto traffic signal
+1247,Single carriageway,Wet or damp,50,Roundabout,Auto traffic signal
+1248,Single carriageway,Dry,50,Roundabout,Give way or uncontrolled
+1249,Single carriageway,Frost or ice,50,Roundabout,Give way or uncontrolled
+1250,Single carriageway,Snow,50,Roundabout,Give way or uncontrolled
+1251,Single carriageway,Wet or damp,50,Roundabout,Give way or uncontrolled
+1252,Single carriageway,Dry,50,Slip road,Auto traffic signal
+1253,Single carriageway,Dry,50,Slip road,Give way or uncontrolled
+1254,Single carriageway,Wet or damp,50,Slip road,Give way or uncontrolled
+1255,Single carriageway,Dry,50,T or staggered junction,Authorised person
+1256,Single carriageway,Dry,50,T or staggered junction,Auto traffic signal
+1257,Single carriageway,Frost or ice,50,T or staggered junction,Auto traffic signal
+1258,Single carriageway,Others,50,T or staggered junction,Auto traffic signal
+1259,Single carriageway,Wet or damp,50,T or staggered junction,Auto traffic signal
+1260,Single carriageway,Dry,50,T or staggered junction,Give way or uncontrolled
+1261,Single carriageway,Frost or ice,50,T or staggered junction,Give way or uncontrolled
+1262,Single carriageway,Others,50,T or staggered junction,Give way or uncontrolled
+1263,Single carriageway,Snow,50,T or staggered junction,Give way or uncontrolled
+1264,Single carriageway,Wet or damp,50,T or staggered junction,Give way or uncontrolled
+1265,Single carriageway,Dry,50,T or staggered junction,Stop sign
+1266,Single carriageway,Wet or damp,50,T or staggered junction,Stop sign
+1267,Single carriageway,Dry,60,Crossroads,Authorised person
+1268,Single carriageway,Dry,60,Crossroads,Auto traffic signal
+1269,Single carriageway,Frost or ice,60,Crossroads,Auto traffic signal
+1270,Single carriageway,Snow,60,Crossroads,Auto traffic signal
+1271,Single carriageway,Wet or damp,60,Crossroads,Auto traffic signal
+1272,Single carriageway,Dry,60,Crossroads,Give way or uncontrolled
+1273,Single carriageway,Frost or ice,60,Crossroads,Give way or uncontrolled
+1274,Single carriageway,Others,60,Crossroads,Give way or uncontrolled
+1275,Single carriageway,Snow,60,Crossroads,Give way or uncontrolled
+1276,Single carriageway,Wet or damp,60,Crossroads,Give way or uncontrolled
+1277,Single carriageway,Dry,60,Crossroads,Stop sign
+1278,Single carriageway,Frost or ice,60,Crossroads,Stop sign
+1279,Single carriageway,Snow,60,Crossroads,Stop sign
+1280,Single carriageway,Wet or damp,60,Crossroads,Stop sign
+1281,Single carriageway,Dry,60,Mini-roundabout,Give way or uncontrolled
+1282,Single carriageway,Wet or damp,60,Mini-roundabout,Give way or uncontrolled
+1283,Single carriageway,Dry,60,More than 4 arms (not roundabout),Auto traffic signal
+1284,Single carriageway,Frost or ice,60,More than 4 arms (not roundabout),Auto traffic signal
+1285,Single carriageway,Wet or damp,60,More than 4 arms (not roundabout),Auto traffic signal
+1286,Single carriageway,Dry,60,More than 4 arms (not roundabout),Give way or uncontrolled
+1287,Single carriageway,Frost or ice,60,More than 4 arms (not roundabout),Give way or uncontrolled
+1288,Single carriageway,Wet or damp,60,More than 4 arms (not roundabout),Give way or uncontrolled
+1289,Single carriageway,Dry,60,More than 4 arms (not roundabout),Stop sign
+1290,Single carriageway,Frost or ice,60,More than 4 arms (not roundabout),Stop sign
+1291,Single carriageway,Dry,60,Not at junction or within 20 metres,Data missing or out of range
+1292,Single carriageway,Flood over 3cm. deep,60,Not at junction or within 20 metres,Data missing or out of range
+1293,Single carriageway,Frost or ice,60,Not at junction or within 20 metres,Data missing or out of range
+1294,Single carriageway,Others,60,Not at junction or within 20 metres,Data missing or out of range
+1295,Single carriageway,Snow,60,Not at junction or within 20 metres,Data missing or out of range
+1296,Single carriageway,Wet or damp,60,Not at junction or within 20 metres,Data missing or out of range
+1297,Single carriageway,Dry,60,Not at junction or within 20 metres,Give way or uncontrolled
+1298,Single carriageway,Dry,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+1299,Single carriageway,Flood over 3cm. deep,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+1300,Single carriageway,Frost or ice,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+1301,Single carriageway,Snow,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+1302,Single carriageway,Wet or damp,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+1303,Single carriageway,Dry,60,Other junction,Authorised person
+1304,Single carriageway,Snow,60,Other junction,Authorised person
+1305,Single carriageway,Wet or damp,60,Other junction,Authorised person
+1306,Single carriageway,Dry,60,Other junction,Auto traffic signal
+1307,Single carriageway,Wet or damp,60,Other junction,Auto traffic signal
+1308,Single carriageway,Dry,60,Other junction,Data missing or out of range
+1309,Single carriageway,Wet or damp,60,Other junction,Data missing or out of range
+1310,Single carriageway,Dry,60,Other junction,Give way or uncontrolled
+1311,Single carriageway,Flood over 3cm. deep,60,Other junction,Give way or uncontrolled
+1312,Single carriageway,Frost or ice,60,Other junction,Give way or uncontrolled
+1313,Single carriageway,Others,60,Other junction,Give way or uncontrolled
+1314,Single carriageway,Snow,60,Other junction,Give way or uncontrolled
+1315,Single carriageway,Wet or damp,60,Other junction,Give way or uncontrolled
+1316,Single carriageway,Dry,60,Other junction,Stop sign
+1317,Single carriageway,Frost or ice,60,Other junction,Stop sign
+1318,Single carriageway,Snow,60,Other junction,Stop sign
+1319,Single carriageway,Wet or damp,60,Other junction,Stop sign
+1320,Single carriageway,Dry,60,Private drive or entrance,Authorised person
+1321,Single carriageway,Wet or damp,60,Private drive or entrance,Authorised person
+1322,Single carriageway,Dry,60,Private drive or entrance,Data missing or out of range
+1323,Single carriageway,Frost or ice,60,Private drive or entrance,Data missing or out of range
+1324,Single carriageway,Wet or damp,60,Private drive or entrance,Data missing or out of range
+1325,Single carriageway,Dry,60,Private drive or entrance,Give way or uncontrolled
+1326,Single carriageway,Flood over 3cm. deep,60,Private drive or entrance,Give way or uncontrolled
+1327,Single carriageway,Frost or ice,60,Private drive or entrance,Give way or uncontrolled
+1328,Single carriageway,Others,60,Private drive or entrance,Give way or uncontrolled
+1329,Single carriageway,Snow,60,Private drive or entrance,Give way or uncontrolled
+1330,Single carriageway,Wet or damp,60,Private drive or entrance,Give way or uncontrolled
+1331,Single carriageway,Dry,60,Private drive or entrance,Stop sign
+1332,Single carriageway,Wet or damp,60,Private drive or entrance,Stop sign
+1333,Single carriageway,Wet or damp,60,Roundabout,Authorised person
+1334,Single carriageway,Dry,60,Roundabout,Auto traffic signal
+1335,Single carriageway,Snow,60,Roundabout,Auto traffic signal
+1336,Single carriageway,Wet or damp,60,Roundabout,Auto traffic signal
+1337,Single carriageway,Dry,60,Roundabout,Give way or uncontrolled
+1338,Single carriageway,Frost or ice,60,Roundabout,Give way or uncontrolled
+1339,Single carriageway,Others,60,Roundabout,Give way or uncontrolled
+1340,Single carriageway,Snow,60,Roundabout,Give way or uncontrolled
+1341,Single carriageway,Wet or damp,60,Roundabout,Give way or uncontrolled
+1342,Single carriageway,Dry,60,Roundabout,Stop sign
+1343,Single carriageway,Dry,60,Slip road,Auto traffic signal
+1344,Single carriageway,Wet or damp,60,Slip road,Auto traffic signal
+1345,Single carriageway,Dry,60,Slip road,Give way or uncontrolled
+1346,Single carriageway,Flood over 3cm. deep,60,Slip road,Give way or uncontrolled
+1347,Single carriageway,Frost or ice,60,Slip road,Give way or uncontrolled
+1348,Single carriageway,Snow,60,Slip road,Give way or uncontrolled
+1349,Single carriageway,Wet or damp,60,Slip road,Give way or uncontrolled
+1350,Single carriageway,Dry,60,Slip road,Stop sign
+1351,Single carriageway,Dry,60,T or staggered junction,Authorised person
+1352,Single carriageway,Frost or ice,60,T or staggered junction,Authorised person
+1353,Single carriageway,Wet or damp,60,T or staggered junction,Authorised person
+1354,Single carriageway,Dry,60,T or staggered junction,Auto traffic signal
+1355,Single carriageway,Frost or ice,60,T or staggered junction,Auto traffic signal
+1356,Single carriageway,Snow,60,T or staggered junction,Auto traffic signal
+1357,Single carriageway,Wet or damp,60,T or staggered junction,Auto traffic signal
+1358,Single carriageway,Dry,60,T or staggered junction,Give way or uncontrolled
+1359,Single carriageway,Flood over 3cm. deep,60,T or staggered junction,Give way or uncontrolled
+1360,Single carriageway,Frost or ice,60,T or staggered junction,Give way or uncontrolled
+1361,Single carriageway,Others,60,T or staggered junction,Give way or uncontrolled
+1362,Single carriageway,Snow,60,T or staggered junction,Give way or uncontrolled
+1363,Single carriageway,Wet or damp,60,T or staggered junction,Give way or uncontrolled
+1364,Single carriageway,Dry,60,T or staggered junction,Stop sign
+1365,Single carriageway,Frost or ice,60,T or staggered junction,Stop sign
+1366,Single carriageway,Snow,60,T or staggered junction,Stop sign
+1367,Single carriageway,Wet or damp,60,T or staggered junction,Stop sign
+1368,Slip road,Dry,20,Not at junction or within 20 metres,Data missing or out of range
+1369,Slip road,Frost or ice,20,Not at junction or within 20 metres,Data missing or out of range
+1370,Slip road,Dry,20,Not at junction or within 20 metres,Not at junction or within 20 metres
+1371,Slip road,Dry,20,Other junction,Auto traffic signal
+1372,Slip road,Wet or damp,20,Other junction,Give way or uncontrolled
+1373,Slip road,Dry,20,Private drive or entrance,Give way or uncontrolled
+1374,Slip road,Dry,20,Slip road,Give way or uncontrolled
+1375,Slip road,Wet or damp,20,T or staggered junction,Give way or uncontrolled
+1376,Slip road,Wet or damp,30,Crossroads,Authorised person
+1377,Slip road,Dry,30,Crossroads,Auto traffic signal
+1378,Slip road,Wet or damp,30,Crossroads,Auto traffic signal
+1379,Slip road,Dry,30,Crossroads,Give way or uncontrolled
+1380,Slip road,Frost or ice,30,Crossroads,Give way or uncontrolled
+1381,Slip road,Wet or damp,30,Crossroads,Give way or uncontrolled
+1382,Slip road,Dry,30,Crossroads,Stop sign
+1383,Slip road,Dry,30,Mini-roundabout,Give way or uncontrolled
+1384,Slip road,Dry,30,More than 4 arms (not roundabout),Auto traffic signal
+1385,Slip road,Frost or ice,30,More than 4 arms (not roundabout),Auto traffic signal
+1386,Slip road,Wet or damp,30,More than 4 arms (not roundabout),Auto traffic signal
+1387,Slip road,Dry,30,More than 4 arms (not roundabout),Give way or uncontrolled
+1388,Slip road,Wet or damp,30,More than 4 arms (not roundabout),Give way or uncontrolled
+1389,Slip road,Dry,30,Not at junction or within 20 metres,Data missing or out of range
+1390,Slip road,Frost or ice,30,Not at junction or within 20 metres,Data missing or out of range
+1391,Slip road,Snow,30,Not at junction or within 20 metres,Data missing or out of range
+1392,Slip road,Wet or damp,30,Not at junction or within 20 metres,Data missing or out of range
+1393,Slip road,Dry,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+1394,Slip road,Frost or ice,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+1395,Slip road,Wet or damp,30,Not at junction or within 20 metres,Not at junction or within 20 metres
+1396,Slip road,Dry,30,Other junction,Auto traffic signal
+1397,Slip road,Dry,30,Other junction,Give way or uncontrolled
+1398,Slip road,Frost or ice,30,Other junction,Give way or uncontrolled
+1399,Slip road,Wet or damp,30,Other junction,Give way or uncontrolled
+1400,Slip road,Dry,30,Other junction,Stop sign
+1401,Slip road,Wet or damp,30,Private drive or entrance,Auto traffic signal
+1402,Slip road,Dry,30,Private drive or entrance,Give way or uncontrolled
+1403,Slip road,Others,30,Private drive or entrance,Give way or uncontrolled
+1404,Slip road,Wet or damp,30,Private drive or entrance,Give way or uncontrolled
+1405,Slip road,Dry,30,Roundabout,Auto traffic signal
+1406,Slip road,Frost or ice,30,Roundabout,Auto traffic signal
+1407,Slip road,Wet or damp,30,Roundabout,Auto traffic signal
+1408,Slip road,Dry,30,Roundabout,Give way or uncontrolled
+1409,Slip road,Frost or ice,30,Roundabout,Give way or uncontrolled
+1410,Slip road,Snow,30,Roundabout,Give way or uncontrolled
+1411,Slip road,Wet or damp,30,Roundabout,Give way or uncontrolled
+1412,Slip road,Dry,30,Roundabout,Stop sign
+1413,Slip road,Wet or damp,30,Roundabout,Stop sign
+1414,Slip road,Dry,30,Slip road,Authorised person
+1415,Slip road,Dry,30,Slip road,Auto traffic signal
+1416,Slip road,Frost or ice,30,Slip road,Auto traffic signal
+1417,Slip road,Wet or damp,30,Slip road,Auto traffic signal
+1418,Slip road,Dry,30,Slip road,Give way or uncontrolled
+1419,Slip road,Frost or ice,30,Slip road,Give way or uncontrolled
+1420,Slip road,Snow,30,Slip road,Give way or uncontrolled
+1421,Slip road,Wet or damp,30,Slip road,Give way or uncontrolled
+1422,Slip road,Dry,30,Slip road,Stop sign
+1423,Slip road,Wet or damp,30,Slip road,Stop sign
+1424,Slip road,Dry,30,T or staggered junction,Auto traffic signal
+1425,Slip road,Wet or damp,30,T or staggered junction,Auto traffic signal
+1426,Slip road,Dry,30,T or staggered junction,Give way or uncontrolled
+1427,Slip road,Frost or ice,30,T or staggered junction,Give way or uncontrolled
+1428,Slip road,Snow,30,T or staggered junction,Give way or uncontrolled
+1429,Slip road,Wet or damp,30,T or staggered junction,Give way or uncontrolled
+1430,Slip road,Dry,30,T or staggered junction,Stop sign
+1431,Slip road,Snow,30,T or staggered junction,Stop sign
+1432,Slip road,Wet or damp,30,T or staggered junction,Stop sign
+1433,Slip road,Dry,40,Crossroads,Auto traffic signal
+1434,Slip road,Wet or damp,40,Crossroads,Auto traffic signal
+1435,Slip road,Dry,40,Crossroads,Give way or uncontrolled
+1436,Slip road,Dry,40,More than 4 arms (not roundabout),Auto traffic signal
+1437,Slip road,Dry,40,More than 4 arms (not roundabout),Give way or uncontrolled
+1438,Slip road,Dry,40,Not at junction or within 20 metres,Data missing or out of range
+1439,Slip road,Snow,40,Not at junction or within 20 metres,Data missing or out of range
+1440,Slip road,Wet or damp,40,Not at junction or within 20 metres,Data missing or out of range
+1441,Slip road,Dry,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+1442,Slip road,Wet or damp,40,Not at junction or within 20 metres,Not at junction or within 20 metres
+1443,Slip road,Wet or damp,40,Other junction,Give way or uncontrolled
+1444,Slip road,Dry,40,Private drive or entrance,Give way or uncontrolled
+1445,Slip road,Dry,40,Roundabout,Auto traffic signal
+1446,Slip road,Wet or damp,40,Roundabout,Auto traffic signal
+1447,Slip road,Dry,40,Roundabout,Give way or uncontrolled
+1448,Slip road,Wet or damp,40,Roundabout,Give way or uncontrolled
+1449,Slip road,Dry,40,Slip road,Auto traffic signal
+1450,Slip road,Dry,40,Slip road,Give way or uncontrolled
+1451,Slip road,Wet or damp,40,Slip road,Give way or uncontrolled
+1452,Slip road,Dry,40,T or staggered junction,Auto traffic signal
+1453,Slip road,Wet or damp,40,T or staggered junction,Auto traffic signal
+1454,Slip road,Dry,40,T or staggered junction,Give way or uncontrolled
+1455,Slip road,Wet or damp,40,T or staggered junction,Give way or uncontrolled
+1456,Slip road,Dry,50,Crossroads,Auto traffic signal
+1457,Slip road,Wet or damp,50,Crossroads,Auto traffic signal
+1458,Slip road,Dry,50,More than 4 arms (not roundabout),Give way or uncontrolled
+1459,Slip road,Wet or damp,50,More than 4 arms (not roundabout),Give way or uncontrolled
+1460,Slip road,Dry,50,Not at junction or within 20 metres,Data missing or out of range
+1461,Slip road,Frost or ice,50,Not at junction or within 20 metres,Data missing or out of range
+1462,Slip road,Snow,50,Not at junction or within 20 metres,Data missing or out of range
+1463,Slip road,Wet or damp,50,Not at junction or within 20 metres,Data missing or out of range
+1464,Slip road,Dry,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+1465,Slip road,Frost or ice,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+1466,Slip road,Wet or damp,50,Not at junction or within 20 metres,Not at junction or within 20 metres
+1467,Slip road,Wet or damp,50,Other junction,Auto traffic signal
+1468,Slip road,Dry,50,Other junction,Give way or uncontrolled
+1469,Slip road,Dry,50,Private drive or entrance,Give way or uncontrolled
+1470,Slip road,Dry,50,Roundabout,Auto traffic signal
+1471,Slip road,Wet or damp,50,Roundabout,Auto traffic signal
+1472,Slip road,Dry,50,Roundabout,Give way or uncontrolled
+1473,Slip road,Frost or ice,50,Roundabout,Give way or uncontrolled
+1474,Slip road,Snow,50,Roundabout,Give way or uncontrolled
+1475,Slip road,Wet or damp,50,Roundabout,Give way or uncontrolled
+1476,Slip road,Wet or damp,50,Slip road,Authorised person
+1477,Slip road,Dry,50,Slip road,Auto traffic signal
+1478,Slip road,Wet or damp,50,Slip road,Auto traffic signal
+1479,Slip road,Dry,50,Slip road,Give way or uncontrolled
+1480,Slip road,Frost or ice,50,Slip road,Give way or uncontrolled
+1481,Slip road,Snow,50,Slip road,Give way or uncontrolled
+1482,Slip road,Wet or damp,50,Slip road,Give way or uncontrolled
+1483,Slip road,Wet or damp,50,Slip road,Stop sign
+1484,Slip road,Dry,50,T or staggered junction,Auto traffic signal
+1485,Slip road,Frost or ice,50,T or staggered junction,Auto traffic signal
+1486,Slip road,Wet or damp,50,T or staggered junction,Auto traffic signal
+1487,Slip road,Dry,50,T or staggered junction,Give way or uncontrolled
+1488,Slip road,Wet or damp,50,T or staggered junction,Give way or uncontrolled
+1489,Slip road,Dry,60,Crossroads,Auto traffic signal
+1490,Slip road,Dry,60,Crossroads,Give way or uncontrolled
+1491,Slip road,Wet or damp,60,Crossroads,Give way or uncontrolled
+1492,Slip road,Dry,60,Mini-roundabout,Give way or uncontrolled
+1493,Slip road,Dry,60,More than 4 arms (not roundabout),Give way or uncontrolled
+1494,Slip road,Wet or damp,60,More than 4 arms (not roundabout),Give way or uncontrolled
+1495,Slip road,Dry,60,Not at junction or within 20 metres,Data missing or out of range
+1496,Slip road,Flood over 3cm. deep,60,Not at junction or within 20 metres,Data missing or out of range
+1497,Slip road,Frost or ice,60,Not at junction or within 20 metres,Data missing or out of range
+1498,Slip road,Snow,60,Not at junction or within 20 metres,Data missing or out of range
+1499,Slip road,Wet or damp,60,Not at junction or within 20 metres,Data missing or out of range
+1500,Slip road,Dry,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+1501,Slip road,Frost or ice,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+1502,Slip road,Snow,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+1503,Slip road,Wet or damp,60,Not at junction or within 20 metres,Not at junction or within 20 metres
+1504,Slip road,Dry,60,Other junction,Give way or uncontrolled
+1505,Slip road,Wet or damp,60,Other junction,Give way or uncontrolled
+1506,Slip road,Frost or ice,60,Other junction,Stop sign
+1507,Slip road,Dry,60,Private drive or entrance,Give way or uncontrolled
+1508,Slip road,Wet or damp,60,Private drive or entrance,Give way or uncontrolled
+1509,Slip road,Dry,60,Roundabout,Auto traffic signal
+1510,Slip road,Wet or damp,60,Roundabout,Auto traffic signal
+1511,Slip road,Dry,60,Roundabout,Give way or uncontrolled
+1512,Slip road,Frost or ice,60,Roundabout,Give way or uncontrolled
+1513,Slip road,Snow,60,Roundabout,Give way or uncontrolled
+1514,Slip road,Wet or damp,60,Roundabout,Give way or uncontrolled
+1515,Slip road,Dry,60,Roundabout,Stop sign
+1516,Slip road,Dry,60,Slip road,Auto traffic signal
+1517,Slip road,Wet or damp,60,Slip road,Auto traffic signal
+1518,Slip road,Dry,60,Slip road,Give way or uncontrolled
+1519,Slip road,Frost or ice,60,Slip road,Give way or uncontrolled
+1520,Slip road,Others,60,Slip road,Give way or uncontrolled
+1521,Slip road,Snow,60,Slip road,Give way or uncontrolled
+1522,Slip road,Wet or damp,60,Slip road,Give way or uncontrolled
+1523,Slip road,Dry,60,Slip road,Stop sign
+1524,Slip road,Wet or damp,60,T or staggered junction,Auto traffic signal
+1525,Slip road,Dry,60,T or staggered junction,Give way or uncontrolled
+1526,Slip road,Snow,60,T or staggered junction,Give way or uncontrolled
+1527,Slip road,Wet or damp,60,T or staggered junction,Give way or uncontrolled
+1528,Slip road,Wet or damp,70,Crossroads,Auto traffic signal
+1529,Slip road,Dry,70,Crossroads,Give way or uncontrolled
+1530,Slip road,Wet or damp,70,Crossroads,Give way or uncontrolled
+1531,Slip road,Dry,70,Mini-roundabout,Give way or uncontrolled
+1532,Slip road,Dry,70,More than 4 arms (not roundabout),Give way or uncontrolled
+1533,Slip road,Wet or damp,70,More than 4 arms (not roundabout),Give way or uncontrolled
+1534,Slip road,Dry,70,Not at junction or within 20 metres,Data missing or out of range
+1535,Slip road,Flood over 3cm. deep,70,Not at junction or within 20 metres,Data missing or out of range
+1536,Slip road,Frost or ice,70,Not at junction or within 20 metres,Data missing or out of range
+1537,Slip road,Snow,70,Not at junction or within 20 metres,Data missing or out of range
+1538,Slip road,Wet or damp,70,Not at junction or within 20 metres,Data missing or out of range
+1539,Slip road,Dry,70,Not at junction or within 20 metres,Not at junction or within 20 metres
+1540,Slip road,Frost or ice,70,Not at junction or within 20 metres,Not at junction or within 20 metres
+1541,Slip road,Snow,70,Not at junction or within 20 metres,Not at junction or within 20 metres
+1542,Slip road,Wet or damp,70,Not at junction or within 20 metres,Not at junction or within 20 metres
+1543,Slip road,Dry,70,Other junction,Auto traffic signal
+1544,Slip road,Wet or damp,70,Other junction,Auto traffic signal
+1545,Slip road,Dry,70,Other junction,Give way or uncontrolled
+1546,Slip road,Wet or damp,70,Other junction,Give way or uncontrolled
+1547,Slip road,Dry,70,Private drive or entrance,Give way or uncontrolled
+1548,Slip road,Frost or ice,70,Private drive or entrance,Give way or uncontrolled
+1549,Slip road,Dry,70,Roundabout,Auto traffic signal
+1550,Slip road,Frost or ice,70,Roundabout,Auto traffic signal
+1551,Slip road,Snow,70,Roundabout,Auto traffic signal
+1552,Slip road,Wet or damp,70,Roundabout,Auto traffic signal
+1553,Slip road,Dry,70,Roundabout,Give way or uncontrolled
+1554,Slip road,Frost or ice,70,Roundabout,Give way or uncontrolled
+1555,Slip road,Wet or damp,70,Roundabout,Give way or uncontrolled
+1556,Slip road,Dry,70,Roundabout,Stop sign
+1557,Slip road,Dry,70,Slip road,Authorised person
+1558,Slip road,Frost or ice,70,Slip road,Authorised person
+1559,Slip road,Wet or damp,70,Slip road,Authorised person
+1560,Slip road,Dry,70,Slip road,Auto traffic signal
+1561,Slip road,Wet or damp,70,Slip road,Auto traffic signal
+1562,Slip road,Dry,70,Slip road,Give way or uncontrolled
+1563,Slip road,Frost or ice,70,Slip road,Give way or uncontrolled
+1564,Slip road,Snow,70,Slip road,Give way or uncontrolled
+1565,Slip road,Wet or damp,70,Slip road,Give way or uncontrolled
+1566,Slip road,Dry,70,Slip road,Stop sign
+1567,Slip road,Frost or ice,70,Slip road,Stop sign
+1568,Slip road,Wet or damp,70,Slip road,Stop sign
+1569,Slip road,Dry,70,T or staggered junction,Auto traffic signal
+1570,Slip road,Frost or ice,70,T or staggered junction,Auto traffic signal
+1571,Slip road,Wet or damp,70,T or staggered junction,Auto traffic signal
+1572,Slip road,Dry,70,T or staggered junction,Give way or uncontrolled
+1573,Slip road,Frost or ice,70,T or staggered junction,Give way or uncontrolled
+1574,Slip road,Snow,70,T or staggered junction,Give way or uncontrolled
+1575,Slip road,Wet or damp,70,T or staggered junction,Give way or uncontrolled
+1576,Slip road,Dry,70,T or staggered junction,Stop sign
