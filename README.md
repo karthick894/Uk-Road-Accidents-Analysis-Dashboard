@@ -2,7 +2,7 @@
 
 An end-to-end data analytics project analyzing UK road accidents across **2021 and 2022** using **Excel, Python libraries, PostgreSQL, and Power BI**. The original single-table dataset was restructured into a **star schema with the help of Gemini** for cleaner modeling, faster SQL querying, and interactive reporting.
 
-<img width="693" height="577" alt="UK Road Accident Dashboard" src=https://github.com/karthick894/Uk-Road-Accidents-Analysis-Dashboard/blob/main/Dashboard/Dashboard%20overview.png>
+<img width="800" height="600" alt="UK Road Accident Dashboard" src=https://github.com/karthick894/Uk-Road-Accidents-Analysis-Dashboard/blob/main/Dashboard/Dashboard%20overview.png>
 
 ## Objective
 * **Track Year-over-Year Trends:** Measure total road accidents, fatalities, and casualties across `2021` and `2022` to understand overall changes.
